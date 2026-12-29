@@ -18,7 +18,7 @@
 从佛城西路南门入校，沿三峡广场草坪到逸夫图书馆，绕过馆舍才会看到北面的圆窗、教学楼组团和小浪底。东湖拱桥、西操场旁的转轮、两片宿舍区都设有定位参照。范围以佛城西路 8 号连片校园为主。
 
 - [学生工作处校园图](https://xsc.hhu.edu.cn/_t213/2023/0903/c4711a264692/page.htm)、[学院地图](https://mky.hhu.edu.cn/6499/list.htm)和[会议手册第 23 页](https://dxy.hhu.edu.cn/_upload/article/files/6c/6c/57ab87c444799e2f6fd5e01d34d9/7bf7f3dd-460d-4e6b-a59b-7060b29a0dc4.pdf#page=23)用于对应路名、楼群、教学区及生活区。按北向影像勾画道路折点、球场、楼翼和湖岸，再用门楼、场地边界和路口校对相对位置。
-- [基建处照片](https://jjc.hhu.edu.cn/5602/list.htm)、[学校航拍](https://www.hhu.edu.cn/2024/0111/c291a272312/page.psp)、[图书馆扩建](https://www.hhu.edu.cn/2017/1030/c9801a157810/page.htm)和[南立面全景](https://www.kinlong.com/jiaoyujianzhu/99.html)用于校门弧形雨棚、图书馆两翼与南北入口、楼梯塔、游泳馆和拱桥造型。
+- [基建处照片](https://jjc.hhu.edu.cn/5602/list.htm)、[学校航拍](https://www.hhu.edu.cn/2024/0111/c291a272312/page.psp)、[图书馆扩建](https://www.hhu.edu.cn/2017/1030/c9801a157810/page.htm)和[南立面全景](https://www.kinlong.com/jiaoyujianzhu/99.html)用于校门弧形雨棚、图书馆两翼与南北入口、楼梯塔、游泳馆和拱桥造型。[商学院外墙](https://hhhbby.github.io/naiwa-campus/compare.html?school=HHU&stop=5)按照片补了中英文院名、玻璃转角和露台栏杆。[游泳馆](https://hhhbby.github.io/naiwa-campus/compare.html?school=HHU&stop=19)前按俯视图分成两组共四片球场，步道通向西侧入口。路灯和绿篱参照照片绘制，间距和数量为近似值。
 - [小浪底广场](https://www.hhu.edu.cn/2012/0617/c322a1822/page.htm)、[新安江转轮](https://jsnews.jschina.com.cn/jsyw/202510/t20251013_s68ed0ba4e4b0505dc23dc60e.shtml)、[商学院资料](https://hhbs.hhu.edu.cn/2025/0623/c18172a304762/page.htm)和[将军山餐厅门头](https://jjy.hhu.edu.cn/23134/list.htm)用于核对地标。转轮放在西操场旁的三角地带，按照片和道路形状估计基座位置与朝向，铭牌小字无法辨读。
 - 叠翠山参考 [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) 的 [Terrarium 高程](https://s3.amazonaws.com/elevation-tiles-prod/terrarium/14/13597/6657.png)。以周围路面为相对零点，按约 20 米间距采样，网格插值后在道路附近逐渐过渡到平面。感谢 [Mapzen 与数据贡献者](https://www.mapzen.com/blog/terrain-tile-service/)，包括 SRTM。地形表达起伏趋势，不能用于测高。
 
@@ -27,7 +27,7 @@
 从大学西街进入北校区，经过弧形校名墙、喷泉和红砖主楼。中心花园在主楼之后，三座穹顶的综合楼位于桃李湖南侧。隔湖是图书馆与计算机学院。地图还保留昭乌达路对面的东区。主楼、综合楼和图书馆各有独立入口与传送点。
 
 - [校友会校园图](https://nmgdxxyh.imu.edu.cn/info/1028/1929.htm)、[旗帜网迎新图](https://flagnet.imu.edu.cn/Special/19fresh/)及[会议资料第 24 页](https://www.colips.org/conferences/clsw2025/web/wp-content/uploads/2025/07/2025CLSW%E4%BC%9A%E5%BA%8F%E5%86%8C7.11.pdf#page=24)用于核对楼群和东区。按主楼檐口整理局部网格，再旋转约 16.8° 对齐真北。没有找到可靠名称的内部道路只画路形，路牌使用可核实的目的地。
-- [校门照片](https://gaokao.eol.cn/jiazhang/zhukao/202305/t20230530_2420637.shtml)、[学校招生网](https://zhaosheng.imu.edu.cn/info/1008/1108.htm)、[校庆影像](https://xiaoqing.imu.edu.cn/hdtg.htm)和[图说内大](https://news.imu.edu.cn/gynd/tsnd.htm)用于区分南门、红砖主楼、喷泉、湖岸和综合楼。校名墙上方的传统蒙古文以连写字形排版，另有中文校名与英文校名，字体是游戏所用字库。
+- [校门照片](https://gaokao.eol.cn/jiazhang/zhukao/202305/t20230530_2420637.shtml)、[学校招生网](https://zhaosheng.imu.edu.cn/info/1008/1108.htm)、[校庆影像](https://xiaoqing.imu.edu.cn/hdtg.htm)和[图说内大](https://news.imu.edu.cn/gynd/tsnd.htm)用于区分南门、红砖主楼、喷泉、湖岸和综合楼。可以从[广场正面](https://hhhbby.github.io/naiwa-campus/compare.html?school=IMU&stop=3)看穹顶和入口，再从[桃李湖北岸](https://hhhbby.github.io/naiwa-campus/compare.html?school=IMU&stop=4)看楼梯间、成对窄窗和转角水平线脚。西侧四柱廊架和岛上垂柳参考湖景照片，照片中无法量出的尺寸和间距做了简化。校名墙上方的传统蒙古文以连写字形排版，另有中文校名与英文校名，字体是游戏所用字库。
 - [蒙古学学院](https://mgx.imu.edu.cn/xygk/xyjj.htm)及[逸夫楼入口照片](https://yz.kaoyan.com/imu/zixun/31/379582/index_16.html)用于转角门厅、台阶、侧坡和金色字样。[经管院资料](https://jjglzhsyzx.imu.edu.cn/)、[计算机学院照片](https://ccs.imu.edu.cn/info/1052/1265.htm)和[校园风光](https://news.imu.edu.cn/gynd/tsnd/xyfg.htm)用于门廊、窗格、校名和院名。
 - [校园景观记述](https://news.imu.edu.cn/article/newsx/zh00250.htm)记录了校训石、桃李湖碑石等景物的大致位置，属历史资料。[学校宣传部文章](https://xcb.imu.edu.cn/info/1078/1244.htm)与[学校照片](https://news.imu.edu.cn/gynd/tsnd/15.htm)用于中心花园骑马像。小型景物的位置为游戏近似，石上细字及所有蒙文题刻尚未逐字核验。
 
