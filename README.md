@@ -13,7 +13,7 @@
 | 华东交通大学 · 双港北区 | [进入](https://hhhbby.github.io/naiwa-campus/play.html?school=ECJTU) | [进入](https://hhhbby.github.io/naiwa-campus/map.html?school=ECJTU) | [查看](https://hhhbby.github.io/naiwa-campus/compare.html?school=ECJTU) |
 | 河北农业大学 · 东校区 | [进入](https://hhhbby.github.io/naiwa-campus/play.html?school=HEBAU) | [进入](https://hhhbby.github.io/naiwa-campus/map.html?school=HEBAU) | [查看](https://hhhbby.github.io/naiwa-campus/compare.html?school=HEBAU) |
 
-对照页可以选地标，拖动分界线看两版效果。点「从这里出发」进入所选地点。把当前对照页网址发给朋友，打开后也会定位到这里。
+对照页每次只加载当前地点的两张实机截图，拖动分界线就能比较两个版本。点「从这里出发」进入所选地点。把当前对照页网址发给朋友，打开后也会定位到这里。
 
 - WASD 移动，Shift 加速，移动鼠标转向。按住 Alt 显示指针。
 - 左键开炮，G 发射双眼光束。双击空格进入或退出飞行，空格上升，X 下降。
