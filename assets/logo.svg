@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" aria-hidden="true">
+ <defs><linearGradient id="milkGold" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#fff582"/><stop offset=".5" stop-color="#ffdc3a"/><stop offset="1" stop-color="#eb9a2c"/></linearGradient></defs>
+ <path d="M32 3C14 3 17 18 12 25C7 32 2 37 4 52Q5 63 17 62H47Q59 63 60 52C62 37 57 32 52 25C47 18 50 3 32 3Z" fill="url(#milkGold)" stroke="#4e2c15" stroke-width="1.8"/>
+ <path d="M13 55C13 28 51 28 51 55Q32 63 13 55Z" fill="#fff0d1"/>
+ <g fill="#202119" stroke="#73ad47" stroke-width="2.6"><ellipse cx="21.5" cy="16" rx="4.5" ry="5.3"/><ellipse cx="42.5" cy="16" rx="4.5" ry="5.3"/></g>
+ <g fill="#fff"><circle cx="20.5" cy="14.4" r="1.1"/><circle cx="41.5" cy="14.4" r="1.1"/></g>
+ <path d="M25 25Q32 27 39 25" fill="none" stroke="#5b2c13" stroke-width="1.9" stroke-linecap="round"/>
+</svg>

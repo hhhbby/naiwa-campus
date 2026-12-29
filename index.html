@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f4f8f7">
+  <title>奶娃飞行队 · 飞越四校</title>
+  <meta name="description" content="从安徽工程大学起飞，探索四座校园。三维飞行、红眼光束、积木挑战，电脑和手机都能玩。">
+  <meta property="og:title" content="奶娃飞行队 · 飞越四校">
+  <meta property="og:description" content="双击起飞，穿梭四座校园。点开就能玩！">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="zh_CN">
+  <meta property="og:image" content="https://hhhbby.github.io/naiwa-campus/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://hhhbby.github.io/naiwa-campus/">
+  <link rel="canonical" href="https://hhhbby.github.io/naiwa-campus/">
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="preload" as="font" type="font/woff2" href="assets/display.woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/flight.webp">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<svg class="shapes" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+  <symbol id="map" viewBox="0 0 24 24"><path d="m3 5 6-2 6 3 6-2v15l-6 2-6-3-6 2Zm6-2v15m6 3V6"/></symbol>
+  <symbol id="controller" viewBox="0 0 24 24"><path d="M7 6h10c2.4 0 3.4 2.4 4 6l1 5a2.6 2.6 0 0 1-4.4 2l-3.3-3H9.7l-3.3 3A2.6 2.6 0 0 1 2 17l1-5c.6-3.6 1.6-6 4-6ZM6 11h4m-2-2v4m7-1h.1m2-2h.1"/></symbol>
+  <symbol id="share" viewBox="0 0 24 24"><circle cx="5" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m7.7 10.5 7.6-4m0 11-7.6-4"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M6.3 4.4a1.4 1.4 0 0 1 2.2-1.2L20 10.8a1.5 1.5 0 0 1 0 2.4L8.5 20.8a1.4 1.4 0 0 1-2.2-1.2Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a1.5 1.5 0 0 0 1.5 1.5h13A1.5 1.5 0 0 0 20 19v-4"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+  <symbol id="copy" viewBox="0 0 24 24"><rect x="8" y="8" width="13" height="13" rx="3"/><path d="M16 5a2 2 0 0 0-2-2H6a3 3 0 0 0-3 3v8a2 2 0 0 0 2 2"/></symbol>
+  <symbol id="stars" viewBox="0 0 24 24"><path d="m10 5 2.3 6.7L19 14l-6.7 2.3L10 23l-2.3-6.7L1 14l6.7-2.3L10 5Z" fill="currentColor" stroke="none"/><path d="M19 2v6m-3-3h6"/></symbol>
+</defs></svg>
+<header>
+ <a class="brand" href="./"><img src="assets/logo.svg" width="42" height="42" alt="">奶娃飞行队</a>
+ <nav aria-label="游戏辅助">
+  <a href="compare.html"><svg><use href="#map"/></svg>四校<span>对照</span></a>
+  <button type="button" data-open="help"><svg><use href="#controller"/></svg>操作<span>指南</span></button>
+  <button type="button" data-open="send" class="share"><svg><use href="#share"/></svg>分享<span>游戏</span></button>
+ </nav>
+</header>
+<main>
+ <section class="hero" aria-labelledby="title">
+  <img class="banner" src="assets/flight.webp" alt="奶娃带着肩炮飞越安工程的林荫道" width="1800" height="840" fetchpriority="high">
+  <div class="lead">
+   <div class="edition"><svg><use href="#stars"/></svg>3D 粒子写实版</div>
+   <h1 id="title">飞越<span>四校</span></h1>
+   <p>从安工程起飞，探索四所校园的 46 个地标。</p>
+   <div class="actions">
+    <a class="start" href="play.html"><svg><use href="#play"/></svg>开始游戏</a>
+    <a class="download" href="play.html" download="奶娃飞行队3D·粒子写实版.html"><svg><use href="#download"/></svg>离线下载</a>
+   </div>
+  </div>
+ </section>
+ <section class="more" aria-labelledby="extra">
+  <div class="row"><h2 id="extra">其他版本</h2><span>手机横屏体验更佳</span></div>
+  <div class="versions">
+    <a href="map.html"><div class="thumb"><img src="assets/map.webp" width="760" height="428" alt="六艺广场"></div><div class="label"><div><h3>四校地图版</h3><p>明亮画风，轻量 3D 漫游</p></div><i><svg><use href="#arrow"/></svg></i></div></a>
+    <a href="classic.html"><div class="thumb"><img src="assets/classic.webp" width="760" height="428" alt="小绿蛙站在校门前"></div><div class="label"><div><h3>经典漫游版</h3><p>回到最初的 3D 校园</p></div><i><svg><use href="#arrow"/></svg></i></div></a>
+    <a href="blocks.html"><div class="thumb"><img src="assets/blocks.webp" width="760" height="456" alt="积木校园与小绿蛙"></div><div class="label"><div><h3>积木挑战版</h3><p>拖动瞄准，蓄力拿三星</p></div><i><svg><use href="#arrow"/></svg></i></div></a>
+  </div>
+ </section>
+</main>
+<footer><span>安徽工程大学</span><span>浙江财经大学</span><span>华东交通大学</span><span>河北农业大学</span></footer>
+<dialog id="help" aria-labelledby="help-title">
+ <div class="box">
+  <button class="close" type="button" aria-label="关闭操作指南" data-close><svg><use href="#close"/></svg></button>
+  <h2 id="help-title">操作指南</h2>
+  <p class="intro">适用于粒子写实版与四校地图版</p>
+  <div class="tabs"><button data-tab="desk" aria-pressed="true">电脑</button><button data-tab="mobile" aria-pressed="false">手机</button></div>
+  <dl id="desk">
+    <dt>移动 / 冲刺</dt><dd>W A S D / Shift</dd>
+    <dt>转动视角</dt><dd>移动鼠标</dd>
+    <dt>显示指针</dt><dd>按住 Alt，松开恢复</dd>
+    <dt>开炮 / 红眼光束</dt><dd>鼠标左键 / G</dd>
+    <dt>切换飞行</dt><dd>双击空格</dd>
+    <dt>上升 / 下降</dt><dd>空格 / X</dd>
+    <dt>地图传送 / 换校</dt><dd>Tab / C</dd>
+    <dt>角色 / 配乐</dt><dd>J / B</dd>
+    <dt>全部快捷键 / 暂停</dt><dd>H / Esc</dd>
+  </dl>
+  <dl id="mobile" hidden>
+    <dt>移动 / 加速</dt><dd>左摇杆，推到底加速</dd>
+    <dt>转动视角</dt><dd>在画面右侧滑动</dd>
+    <dt>开炮</dt><dd>按住炮键，滑动瞄准</dd>
+    <dt>红眼光束</dt><dd>按住眼睛键</dd>
+    <dt>切换飞行</dt><dd>双击上箭头</dd>
+    <dt>上升 / 下降</dt><dd>按住上 / 下箭头</dd>
+    <dt>传送 / 换校</dt><dd>点小地图 / 左上校名</dd>
+  </dl>
+  <a class="solid" href="play.html"><svg><use href="#play"/></svg>开始游戏</a>
+ </div>
+</dialog>
+<dialog id="send" aria-labelledby="send-title">
+ <div class="box">
+  <button class="close" type="button" aria-label="关闭分享" data-close><svg><use href="#close"/></svg></button>
+  <h2 id="send-title">分享给朋友</h2>
+  <p class="intro">扫码或打开链接，直接选版本游玩。</p>
+  <img class="qr" src="assets/qr.png" alt="奶娃飞行队游戏首页二维码" width="210" height="210" loading="lazy">
+  <input aria-label="游戏链接" id="address" value="https://hhhbby.github.io/naiwa-campus/" readonly>
+  <button type="button" id="copyLink" class="solid"><svg><use href="#copy"/></svg><span aria-live="polite">复制链接</span></button>
+  <div class="links"><a href="assets/qr.png" download="奶娃飞行队·扫码游玩.png">保存二维码</a><button type="button" id="native" hidden>系统分享</button></div>
+ </div>
+</dialog>
+</body>
+</html>
