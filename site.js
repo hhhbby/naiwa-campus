@@ -36,7 +36,7 @@ one('copyLink').addEventListener('click',async()=>{
 if(navigator.share){
   one('native').hidden=false;
   one('native').addEventListener('click',async()=>{
-    try{await navigator.share({title:'奶娃飞行队 · 飞越四校',url:field.value})}
+    try{await navigator.share({title:'奶娃飞行队 · 飞越六校',url:field.value})}
     catch(e){if(e.name!=='AbortError'){field.focus();field.select()}}
   });
 }

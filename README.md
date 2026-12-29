@@ -1,13 +1,23 @@
-# 奶娃飞行队
+# 奶娃飞行队 · 飞越六校
 
-[打开游戏厅](https://hhhbby.github.io/naiwa-campus/) · [直接玩粒子写实版](https://hhhbby.github.io/naiwa-campus/play.html)
+[打开游戏厅](https://hhhbby.github.io/naiwa-campus/) · [六校实机对照](https://hhhbby.github.io/naiwa-campus/compare.html) · [建模依据和精度说明](campus-sources.md)
 
-电脑和手机都能玩。首页提供四个版本、校园对照图、操作指南和分享二维码。手机推荐横屏。
+电脑、手机浏览器均可游玩，手机推荐横屏。粒子写实版和地图版共用 89 个地标，另外两款早期游戏保留四校内容。
 
-写实版和地图版的电脑操作
+| 校园 | 粒子写实版 | 地图版 | 实机对照 |
+| --- | --- | --- | --- |
+| 河海大学 · 江宁校区 | [进入](https://hhhbby.github.io/naiwa-campus/play.html?school=HHU) | [进入](https://hhhbby.github.io/naiwa-campus/map.html?school=HHU) | [查看](https://hhhbby.github.io/naiwa-campus/compare.html?school=HHU) |
+| 内蒙古大学 · 北校区 | [进入](https://hhhbby.github.io/naiwa-campus/play.html?school=IMU) | [进入](https://hhhbby.github.io/naiwa-campus/map.html?school=IMU) | [查看](https://hhhbby.github.io/naiwa-campus/compare.html?school=IMU) |
+| 安徽工程大学 · 校本部 | [进入](https://hhhbby.github.io/naiwa-campus/play.html?school=AHPU) | [进入](https://hhhbby.github.io/naiwa-campus/map.html?school=AHPU) | [查看](https://hhhbby.github.io/naiwa-campus/compare.html?school=AHPU) |
+| 浙江财经大学 · 下沙校区 | [进入](https://hhhbby.github.io/naiwa-campus/play.html?school=ZUFE) | [进入](https://hhhbby.github.io/naiwa-campus/map.html?school=ZUFE) | [查看](https://hhhbby.github.io/naiwa-campus/compare.html?school=ZUFE) |
+| 华东交通大学 · 双港北区 | [进入](https://hhhbby.github.io/naiwa-campus/play.html?school=ECJTU) | [进入](https://hhhbby.github.io/naiwa-campus/map.html?school=ECJTU) | [查看](https://hhhbby.github.io/naiwa-campus/compare.html?school=ECJTU) |
+| 河北农业大学 · 东校区 | [进入](https://hhhbby.github.io/naiwa-campus/play.html?school=HEBAU) | [进入](https://hhhbby.github.io/naiwa-campus/map.html?school=HEBAU) | [查看](https://hhhbby.github.io/naiwa-campus/compare.html?school=HEBAU) |
 
-- WASD 移动，移动鼠标转向。按住 Alt 显示指针，松开继续转向。
-- 左键开炮，G 发射红眼光束。双击空格切换飞行，空格上升，X 下降。
-- Tab 打开传送地图，C 换学校，H 看快捷键。按 J 看角色，B 选配乐。
+对照页可以选地标，拖动分界线看两版效果。点「从这里出发」进入所选地点。把当前对照页网址发给朋友，打开后也会定位到这里。
 
-这里是 GitHub Pages 静态发布目录。四个游戏 HTML 均可单独下载，浏览器离线打开。校园根据图件和照片做了游戏化简化，旧版布局与新版不同。存档和自行导入的内容保存在浏览器本地。网页使用 Noto Sans SC 字体子集，许可见 [OFL](assets/OFL.txt)。游戏所用库及字体许可随相应页面内嵌。
+- WASD 移动，Shift 加速，移动鼠标转向。按住 Alt 显示指针。
+- 左键开炮，G 发射双眼光束。双击空格进入或退出飞行，空格上升，X 下降。
+- Tab 传送，C 换校，H 查看快捷键，J 查看角色，B 选配乐，R 修复场景。
+- 手机用左侧摇杆、右侧滑动和屏幕按钮。点左上角的校名换学校，点小地图传送。
+
+游戏文件可以单独下载，浏览器本地打开。地标外观和路牌为游戏化还原，场景不能用于校内导航。偏好和自行导入的内容保存在浏览器本地。网页使用 Noto Sans SC 字体子集，许可见 [OFL](assets/OFL.txt)。各版游戏随页面附带所用库和字体的许可。
