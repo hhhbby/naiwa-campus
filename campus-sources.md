@@ -108,3 +108,11 @@
 - 八份数据分别在 `models/ahpu.mjs`、`models/zufe.mjs`、`models/ecjtu.mjs`、`models/hebau.mjs`、`models/hhu.mjs`、`models/imu.mjs`、`models/lynu.mjs` 和 `models/ytu.mjs`。`school.mjs` 以各校门为局部原点，向东为正 X，向北为负 Z，向上为正 Y。角度按平面图顺时针记。原始输入的第 3、4 项为体块宽深。`unit` 为当地每个参考像素折算的近似米数。
 - 结构与显示只复用材质、建筑构件、树种和球场等生成工具。八校分别存有路线折点、建筑的位置与朝向、水岸多边形、操场与广场轮廓。建筑几何在生成后才传给移动、瞄准与破坏逻辑。原四座校区的主要立面分别位于 `models/wuhu.mjs`、`models/xiasha.mjs`、`models/nanchang.mjs` 和 `models/baoding.mjs`。新校区的建筑在 `models/jiangning.mjs`、`models/saihan.mjs`、`models/peach.mjs`、`models/yibin.mjs` 和 `models/laishan.mjs`，路牌、水岸等在 `models/streets.mjs`、`models/coast.mjs` 和 `models/waterside.mjs`，叠翠山网格在 `models/ridge.mjs`。两版游戏共用同一组数据。
 - `tools/rules.mjs` 会检查楼体中心和水域重叠、主路径穿过主体、各站碰撞、射击后悬浮物和移动。静态 GLB 适合查看模型。可交互的结构规则只在 HTML 游戏中运行。
+
+## 商铺和服务窗口
+
+按 K 或点校名下的“逛商铺”可以从街区进入，也可以直接选择门面。商铺数量包含餐饮档口、超市分区和自助服务柜台。一处店铺可能有多个窗口。建筑位置沿用校园地图，商业服务范围参考校方资料、校内生活指南和往年经营信息。没有可辨照片的店距、外摆、室内商品、营业情况和品牌排序均作了游戏化处理，不能视作实时店铺名录。行人是程序生成的虚拟角色，路线与客流为模拟。
+
+### 安徽工程大学
+
+[校方暑期保障说明](https://www.ahpu.edu.cn/2026/0709/c5a274976/page.htm)提到西区生活服务中心的超市、快递、文印、眼镜、奶茶和咖啡服务。[西区一楼租赁信息](https://www.ejy365.com/info/ejy395787)用于核对超市的 116、117 室。西区两翼把部分内铺和服务功能放到可见立面，方位与门面次序均为示意。[校方撤场提醒](https://hqbz.ahpu.edu.cn/_t65/2026/0716/c1330a275368/page.psp)列出了原有水果、理发、维修和超市等业态。东区食堂附近保留旧业态的游戏化展示，不表示原商户仍在营业。
