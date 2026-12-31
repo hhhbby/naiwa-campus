@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
   <meta name="theme-color" content="#f4f8f7">
   <title>奶娃飞行队 · 飞越八校</title>
-  <meta name="description" content="四位角色各有专属武器。飞越八座校园，探索 163 个地标，直达 283 个店面和档口。电脑和手机都能玩。">
+  <meta name="description" content="六人好友联机，凭房间号加入。自由选角色，一起飞越八座校园，同步建筑倒塌和地面破坏。保留离线单机。">
   <meta property="og:title" content="奶娃飞行队 · 飞越八校">
-  <meta property="og:description" content="从洛师礼仪门到烟大三元湖，八所大学、163 个地标，点开就能玩。">
+  <meta property="og:description" content="开个房间，选好角色，和朋友一起飞越八校。电脑和手机都能加入。">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="zh_CN">
   <meta property="og:image" content="https://hhhbby.github.io/naiwa-campus/assets/share.jpg?v=9">
@@ -18,11 +18,12 @@
   <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
   <link rel="preload" as="font" type="font/woff2" href="assets/display.woff2?v=9" crossorigin>
   <link rel="preload" as="image" href="assets/flight.webp">
-  <link rel="stylesheet" href="site.css?v=10">
-  <script src="site.js?v=10" defer></script>
+  <link rel="stylesheet" href="site.css?v=11">
+  <script src="site.js?v=11" defer></script>
 </head>
 <body>
 <svg class="shapes" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+  <symbol id="crew" viewBox="0 0 24 24"><circle cx="9" cy="7.5" r="3.7"/><path d="M2 20v-1.5c0-3 2.6-5 5.7-5h2.6c3 0 5.7 2 5.7 5V20m.5-16a3.6 3.6 0 0 1 0 7M19 14c2 .9 3 2.5 3 4.6V20"/></symbol>
   <symbol id="map" viewBox="0 0 24 24"><path d="m3 5 6-2 6 3 6-2v15l-6 2-6-3-6 2Zm6-2v15m6 3V6"/></symbol>
   <symbol id="controller" viewBox="0 0 24 24"><path d="M7 6h10c2.4 0 3.4 2.4 4 6l1 5a2.6 2.6 0 0 1-4.4 2l-3.3-3H9.7l-3.3 3A2.6 2.6 0 0 1 2 17l1-5c.6-3.6 1.6-6 4-6ZM6 11h4m-2-2v4m7-1h.1m2-2h.1"/></symbol>
   <symbol id="share" viewBox="0 0 24 24"><circle cx="5" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m7.7 10.5 7.6-4m0 11-7.6-4"/></symbol>
@@ -46,70 +47,95 @@
  <section class="hero" aria-labelledby="title">
   <img class="banner" src="assets/flight.webp" alt="奶娃带着肩炮飞越安工程的林荫道" width="1800" height="840" fetchpriority="high">
   <div class="lead">
-   <div class="edition"><svg><use href="#stars"/></svg>3D 粒子写实版</div>
+   <div class="edition"><svg><use href="#stars"/></svg>3D 好友联机 · 最多 6 人</div>
    <h1 id="title">飞越<span>八校</span></h1>
-   <p>双击起飞，探索八座校园的 163 个地标。</p>
+   <p>凭房间号集合，和朋友一起飞越校园。</p>
    <div class="actions">
-    <a class="start" href="play.html"><svg><use href="#play"/></svg>开始游戏</a>
-    <a class="download" href="downloads/play.html" download="奶娃飞行队3D·粒子写实版.html"><svg><use href="#download"/></svg>离线下载</a>
+    <a class="start" href="team/"><svg><use href="#crew"/></svg>创建房间</a>
+    <a class="download" href="team/#join">加入房间<svg><use href="#arrow"/></svg></a>
    </div>
+   <div class="one-player"><a href="team/?solo=1"><svg><use href="#play"/></svg>单人游玩</a><i></i><a href="play.html">原版单机</a><i></i><a href="downloads/solo.html" download="奶娃飞行队3D·八校精细版.html"><svg><use href="#download"/></svg>离线下载</a></div>
   </div>
  </section>
  <section class="more hub" id="schools" aria-labelledby="choose">
   <div class="row"><h2 id="choose">选择校园</h2><a href="compare.html?school=AHPU&amp;market=1">预览各校商铺<svg><use href="#arrow"/></svg></a></div>
-  <p class="hub-note">点校名从校门出发，点「逛商铺」直达店前。<span>八校共 61 个区域、283 个店面和档口。</span></p>
+  <p class="hub-note">点校名可单人游玩，点「开房间」邀请好友。<span>八校共 163 个地标、283 个店面和档口。</span></p>
   <div class="campuses">
    <article class="school-card">
-    <a class="school-play" href="play.html?school=LYNU" aria-label="从洛阳师范学院伊滨校区出发"><div><img src="assets/lynu.webp?v=9" width="648" height="306" alt=""></div><section><h3>洛阳师范学院</h3><p>洛阳 · 伊滨校区</p></section><svg><use href="#play"/></svg></a>
-    <a class="shop-jump" href="play.html?school=LYNU&amp;market=1" aria-label="逛洛阳师范学院商铺，8 个区域，42 个店面和档口"><svg aria-hidden="true"><use href="#store"/></svg>逛商铺<small>8 区 · 42 处</small></a>
+    <a class="school-play" href="team/?solo=1&amp;school=AHPU" aria-label="单人从安徽工程大学校本部出发"><div><img src="team/assets/ahpu.webp?v=11" width="648" height="306" alt=""></div><section><h3>安徽工程大学</h3><p>芜湖 · 校本部</p></section><svg><use href="#play"/></svg></a>
+    <div class="card-ways"><a class="room-jump" href="team/?school=AHPU" aria-label="在安徽工程大学创建联机房间"><svg><use href="#crew"/></svg>开房间</a><a class="shop-jump" href="team/?solo=1&amp;school=AHPU&amp;market=1" aria-label="逛安徽工程大学商铺，5 个区域，25 个店面和档口"><svg aria-hidden="true"><use href="#store"/></svg>逛商铺<small>5 区 · 25 处</small></a></div>
    </article>
    <article class="school-card">
-    <a class="school-play" href="play.html?school=YTU" aria-label="从烟台大学北校区出发"><div><img src="assets/ytu.webp?v=9" width="648" height="306" alt=""></div><section><h3>烟台大学</h3><p>烟台 · 北校区</p></section><svg><use href="#play"/></svg></a>
-    <a class="shop-jump" href="play.html?school=YTU&amp;market=1" aria-label="逛烟台大学商铺，11 个区域，49 个店面和档口"><svg aria-hidden="true"><use href="#store"/></svg>逛商铺<small>11 区 · 49 处</small></a>
+    <a class="school-play" href="team/?solo=1&amp;school=HHU" aria-label="单人从河海大学江宁校区出发"><div><img src="team/assets/hhu.webp?v=11" width="648" height="306" alt=""></div><section><h3>河海大学</h3><p>南京 · 江宁校区</p></section><svg><use href="#play"/></svg></a>
+    <div class="card-ways"><a class="room-jump" href="team/?school=HHU" aria-label="在河海大学创建联机房间"><svg><use href="#crew"/></svg>开房间</a><a class="shop-jump" href="team/?solo=1&amp;school=HHU&amp;market=1" aria-label="逛河海大学商铺，7 个区域，30 个店面和档口"><svg aria-hidden="true"><use href="#store"/></svg>逛商铺<small>7 区 · 30 处</small></a></div>
    </article>
    <article class="school-card">
-    <a class="school-play" href="play.html?school=HHU" aria-label="从河海大学江宁校区出发"><div><img src="assets/hhu.webp?v=9" width="648" height="306" alt=""></div><section><h3>河海大学</h3><p>南京 · 江宁校区</p></section><svg><use href="#play"/></svg></a>
-    <a class="shop-jump" href="play.html?school=HHU&amp;market=1" aria-label="逛河海大学商铺，7 个区域，30 个店面和档口"><svg aria-hidden="true"><use href="#store"/></svg>逛商铺<small>7 区 · 30 处</small></a>
+    <a class="school-play" href="team/?solo=1&amp;school=IMU" aria-label="单人从内蒙古大学北校区出发"><div><img src="team/assets/imu.webp?v=11" width="648" height="306" alt=""></div><section><h3>内蒙古大学</h3><p>呼和浩特 · 北校区</p></section><svg><use href="#play"/></svg></a>
+    <div class="card-ways"><a class="room-jump" href="team/?school=IMU" aria-label="在内蒙古大学创建联机房间"><svg><use href="#crew"/></svg>开房间</a><a class="shop-jump" href="team/?solo=1&amp;school=IMU&amp;market=1" aria-label="逛内蒙古大学商铺，7 个区域，37 个店面和档口"><svg aria-hidden="true"><use href="#store"/></svg>逛商铺<small>7 区 · 37 处</small></a></div>
    </article>
    <article class="school-card">
-    <a class="school-play" href="play.html?school=IMU" aria-label="从内蒙古大学北校区出发"><div><img src="assets/imu.webp?v=9" width="648" height="306" alt=""></div><section><h3>内蒙古大学</h3><p>呼和浩特 · 北校区</p></section><svg><use href="#play"/></svg></a>
-    <a class="shop-jump" href="play.html?school=IMU&amp;market=1" aria-label="逛内蒙古大学商铺，7 个区域，37 个店面和档口"><svg aria-hidden="true"><use href="#store"/></svg>逛商铺<small>7 区 · 37 处</small></a>
+    <a class="school-play" href="team/?solo=1&amp;school=ZUFE" aria-label="单人从浙江财经大学下沙校区出发"><div><img src="assets/zufe.webp?v=9" width="648" height="306" alt=""></div><section><h3>浙江财经大学</h3><p>杭州 · 下沙校区</p></section><svg><use href="#play"/></svg></a>
+    <div class="card-ways"><a class="room-jump" href="team/?school=ZUFE" aria-label="在浙江财经大学创建联机房间"><svg><use href="#crew"/></svg>开房间</a><a class="shop-jump" href="team/?solo=1&amp;school=ZUFE&amp;market=1" aria-label="逛浙江财经大学商铺，11 个区域，43 个店面和档口"><svg aria-hidden="true"><use href="#store"/></svg>逛商铺<small>11 区 · 43 处</small></a></div>
    </article>
    <article class="school-card">
-    <a class="school-play" href="play.html?school=AHPU" aria-label="从安徽工程大学校本部出发"><div><img src="assets/ahpu.webp?v=9" width="648" height="306" alt=""></div><section><h3>安徽工程大学</h3><p>芜湖 · 校本部</p></section><svg><use href="#play"/></svg></a>
-    <a class="shop-jump" href="play.html?school=AHPU&amp;market=1" aria-label="逛安徽工程大学商铺，5 个区域，25 个店面和档口"><svg aria-hidden="true"><use href="#store"/></svg>逛商铺<small>5 区 · 25 处</small></a>
+    <a class="school-play" href="team/?solo=1&amp;school=ECJTU" aria-label="单人从华东交通大学双港北区出发"><div><img src="assets/ecjtu.webp?v=9" width="648" height="306" alt=""></div><section><h3>华东交通大学</h3><p>南昌 · 双港北区</p></section><svg><use href="#play"/></svg></a>
+    <div class="card-ways"><a class="room-jump" href="team/?school=ECJTU" aria-label="在华东交通大学创建联机房间"><svg><use href="#crew"/></svg>开房间</a><a class="shop-jump" href="team/?solo=1&amp;school=ECJTU&amp;market=1" aria-label="逛华东交通大学商铺，4 个区域，26 个店面和档口"><svg aria-hidden="true"><use href="#store"/></svg>逛商铺<small>4 区 · 26 处</small></a></div>
    </article>
    <article class="school-card">
-    <a class="school-play" href="play.html?school=ZUFE" aria-label="从浙江财经大学下沙校区出发"><div><img src="assets/zufe.webp?v=9" width="648" height="306" alt=""></div><section><h3>浙江财经大学</h3><p>杭州 · 下沙校区</p></section><svg><use href="#play"/></svg></a>
-    <a class="shop-jump" href="play.html?school=ZUFE&amp;market=1" aria-label="逛浙江财经大学商铺，11 个区域，43 个店面和档口"><svg aria-hidden="true"><use href="#store"/></svg>逛商铺<small>11 区 · 43 处</small></a>
+    <a class="school-play" href="team/?solo=1&amp;school=HEBAU" aria-label="单人从河北农业大学东校区出发"><div><img src="assets/hebau.webp?v=9" width="648" height="306" alt=""></div><section><h3>河北农业大学</h3><p>保定 · 东校区</p></section><svg><use href="#play"/></svg></a>
+    <div class="card-ways"><a class="room-jump" href="team/?school=HEBAU" aria-label="在河北农业大学创建联机房间"><svg><use href="#crew"/></svg>开房间</a><a class="shop-jump" href="team/?solo=1&amp;school=HEBAU&amp;market=1" aria-label="逛河北农业大学商铺，8 个区域，31 个店面和档口"><svg aria-hidden="true"><use href="#store"/></svg>逛商铺<small>8 区 · 31 处</small></a></div>
    </article>
    <article class="school-card">
-    <a class="school-play" href="play.html?school=ECJTU" aria-label="从华东交通大学双港北区出发"><div><img src="assets/ecjtu.webp?v=9" width="648" height="306" alt=""></div><section><h3>华东交通大学</h3><p>南昌 · 双港北区</p></section><svg><use href="#play"/></svg></a>
-    <a class="shop-jump" href="play.html?school=ECJTU&amp;market=1" aria-label="逛华东交通大学商铺，4 个区域，26 个店面和档口"><svg aria-hidden="true"><use href="#store"/></svg>逛商铺<small>4 区 · 26 处</small></a>
+    <a class="school-play" href="team/?solo=1&amp;school=LYNU" aria-label="单人从洛阳师范学院伊滨校区出发"><div><img src="assets/lynu.webp?v=9" width="648" height="306" alt=""></div><section><h3>洛阳师范学院</h3><p>洛阳 · 伊滨校区</p></section><svg><use href="#play"/></svg></a>
+    <div class="card-ways"><a class="room-jump" href="team/?school=LYNU" aria-label="在洛阳师范学院创建联机房间"><svg><use href="#crew"/></svg>开房间</a><a class="shop-jump" href="team/?solo=1&amp;school=LYNU&amp;market=1" aria-label="逛洛阳师范学院商铺，8 个区域，42 个店面和档口"><svg aria-hidden="true"><use href="#store"/></svg>逛商铺<small>8 区 · 42 处</small></a></div>
    </article>
    <article class="school-card">
-    <a class="school-play" href="play.html?school=HEBAU" aria-label="从河北农业大学东校区出发"><div><img src="assets/hebau.webp?v=9" width="648" height="306" alt=""></div><section><h3>河北农业大学</h3><p>保定 · 东校区</p></section><svg><use href="#play"/></svg></a>
-    <a class="shop-jump" href="play.html?school=HEBAU&amp;market=1" aria-label="逛河北农业大学商铺，8 个区域，31 个店面和档口"><svg aria-hidden="true"><use href="#store"/></svg>逛商铺<small>8 区 · 31 处</small></a>
+    <a class="school-play" href="team/?solo=1&amp;school=YTU" aria-label="单人从烟台大学北校区出发"><div><img src="assets/ytu.webp?v=9" width="648" height="306" alt=""></div><section><h3>烟台大学</h3><p>烟台 · 北校区</p></section><svg><use href="#play"/></svg></a>
+    <div class="card-ways"><a class="room-jump" href="team/?school=YTU" aria-label="在烟台大学创建联机房间"><svg><use href="#crew"/></svg>开房间</a><a class="shop-jump" href="team/?solo=1&amp;school=YTU&amp;market=1" aria-label="逛烟台大学商铺，11 个区域，49 个店面和档口"><svg aria-hidden="true"><use href="#store"/></svg>逛商铺<small>11 区 · 49 处</small></a></div>
    </article>
+  </div>
+ </section>
+ <section class="more new-tour" aria-labelledby="tour-title">
+  <div class="row"><h2 id="tour-title">精细版取景地</h2><span>游戏实景 · 点图单人直达</span></div>
+  <div class="focus-tabs" role="group" aria-label="选择精细版校园"><button type="button" data-photo="AHPU" aria-controls="shots-AHPU" aria-pressed="true">安徽工程大学</button><button type="button" data-photo="HHU" aria-controls="shots-HHU" aria-pressed="false">河海大学</button><button type="button" data-photo="IMU" aria-controls="shots-IMU" aria-pressed="false">内蒙古大学</button></div>
+  <div class="sights" id="shots-AHPU">
+   <a href="team/?solo=1&amp;school=AHPU&amp;stop=1" aria-label="单人漫游安徽工程大学北京中路正门"><img src="team/assets/ahpu.webp?v=11" alt="" loading="lazy" width="1248" height="702"><span>北京中路正门<svg><use href="#arrow"/></svg></span></a>
+   <a href="team/?solo=1&amp;school=AHPU&amp;stop=2" aria-label="单人漫游安徽工程大学图书馆"><img src="assets/views/ahpu-2.webp?v=11" alt="" loading="lazy" width="1248" height="702"><span>图书馆<svg><use href="#arrow"/></svg></span></a>
+   <a href="team/?solo=1&amp;school=AHPU&amp;stop=6" aria-label="单人漫游安徽工程大学六艺广场"><img src="assets/views/ahpu-6.webp?v=11" alt="" loading="lazy" width="1248" height="702"><span>六艺广场<svg><use href="#arrow"/></svg></span></a>
+   <a href="team/?solo=1&amp;school=AHPU&amp;stop=17" aria-label="单人漫游安徽工程大学第一食堂"><img src="assets/views/ahpu-17.webp?v=11" alt="" loading="lazy" width="1248" height="702"><span>第一食堂<svg><use href="#arrow"/></svg></span></a>
+  </div>
+  <div class="sights" id="shots-HHU" hidden>
+   <a href="team/?solo=1&amp;school=HHU&amp;stop=1" aria-label="单人漫游河海大学江宁南门"><img src="team/assets/hhu.webp?v=11" alt="" loading="lazy" width="1248" height="702"><span>江宁南门<svg><use href="#arrow"/></svg></span></a>
+   <a href="team/?solo=1&amp;school=HHU&amp;stop=2" aria-label="单人漫游河海大学逸夫图书馆"><img src="assets/views/hhu-2.webp?v=11" alt="" loading="lazy" width="1248" height="702"><span>逸夫图书馆<svg><use href="#arrow"/></svg></span></a>
+   <a href="team/?solo=1&amp;school=HHU&amp;stop=24" aria-label="单人漫游河海大学小浪底广场"><img src="assets/views/hhu-24.webp?v=11" alt="" loading="lazy" width="1248" height="702"><span>小浪底广场<svg><use href="#arrow"/></svg></span></a>
+   <a href="team/?solo=1&amp;school=HHU&amp;stop=5" aria-label="单人漫游河海大学博学楼"><img src="assets/views/hhu-5.webp?v=11" alt="" loading="lazy" width="1248" height="702"><span>博学楼<svg><use href="#arrow"/></svg></span></a>
+  </div>
+  <div class="sights" id="shots-IMU" hidden>
+   <a href="team/?solo=1&amp;school=IMU&amp;stop=1" aria-label="单人漫游内蒙古大学大学西街南门"><img src="team/assets/imu.webp?v=11" alt="" loading="lazy" width="1248" height="702"><span>大学西街南门<svg><use href="#arrow"/></svg></span></a>
+   <a href="team/?solo=1&amp;school=IMU&amp;stop=2" aria-label="单人漫游内蒙古大学主楼喷泉"><img src="assets/views/imu-2.webp?v=11" alt="" loading="lazy" width="1248" height="702"><span>主楼喷泉<svg><use href="#arrow"/></svg></span></a>
+   <a href="team/?solo=1&amp;school=IMU&amp;stop=3" aria-label="单人漫游内蒙古大学综合楼"><img src="assets/views/imu-3.webp?v=11" alt="" loading="lazy" width="1248" height="702"><span>综合楼<svg><use href="#arrow"/></svg></span></a>
+   <a href="team/?solo=1&amp;school=IMU&amp;stop=4" aria-label="单人漫游内蒙古大学桃李湖"><img src="assets/views/imu-4.webp?v=11" alt="" loading="lazy" width="1248" height="702"><span>桃李湖<svg><use href="#arrow"/></svg></span></a>
   </div>
  </section>
  <section class="more" aria-labelledby="extra">
   <div class="row"><h2 id="extra">其他版本</h2><span>手机横屏体验更佳</span></div>
   <div class="versions">
+    <a href="play.html"><div class="thumb"><img src="assets/flight.webp" width="760" height="428" alt="奶娃在校园上空飞行"></div><div class="label"><div><h3>原版单机</h3><p>八校粒子写实版</p></div><i><svg><use href="#arrow"/></svg></i></div></a>
     <a href="map.html"><div class="thumb"><img src="assets/map.webp" width="760" height="428" alt="六艺广场"></div><div class="label"><div><h3>八校地图版</h3><p>明亮画风，轻量 3D 漫游</p></div><i><svg><use href="#arrow"/></svg></i></div></a>
     <a href="classic.html"><div class="thumb"><img src="assets/classic.webp" width="760" height="428" alt="小绿蛙站在校门前"></div><div class="label"><div><h3>经典漫游版</h3><p>原版四校 · 自由漫游</p></div><i><svg><use href="#arrow"/></svg></i></div></a>
     <a href="blocks.html"><div class="thumb"><img src="assets/blocks.webp" width="760" height="456" alt="积木校园与小绿蛙"></div><div class="label"><div><h3>积木挑战版</h3><p>原版四校 · 蓄力拿三星</p></div><i><svg><use href="#arrow"/></svg></i></div></a>
   </div>
  </section>
 </main>
-<footer><span>奶娃飞行队 · 八校版</span><a href="https://github.com/hhhbby/naiwa-campus/blob/main/campus-sources.md" target="_blank" rel="noreferrer">校园资料与建模说明 ↗</a></footer>
+<footer><a href="downloads/play.html" download="奶娃飞行队3D·粒子写实版.html">原版单机下载</a><a href="https://github.com/hhhbby/naiwa-campus/blob/main/campus-sources.md" target="_blank" rel="noreferrer">校园资料与建模说明 ↗</a></footer>
 <dialog id="help" aria-labelledby="help-title">
  <div class="box">
   <button class="close" type="button" aria-label="关闭操作指南" data-close><svg><use href="#close"/></svg></button>
   <h2 id="help-title">操作指南</h2>
-  <p class="intro">进入校园和换角色时，自动装备角色专属武器。</p>
+  <p class="intro">创建房间后把号码或邀请链接发给朋友。房主可切校、修复校园，离开会解散房间。</p>
   <div class="tabs"><button data-tab="desk" aria-pressed="true">电脑</button><button data-tab="mobile" aria-pressed="false">手机</button></div>
   <dl id="desk">
+    <dt>房间 / 传送到队友</dt><dd>L，点队友名字</dd>
     <dt>移动 / 冲刺</dt><dd>W A S D / Shift</dd>
     <dt>转动视角</dt><dd>移动鼠标</dd>
     <dt>显示指针</dt><dd>按住 Alt，可点选武器</dd>
@@ -124,6 +150,7 @@
     <dt>全部快捷键 / 暂停</dt><dd>H / Esc</dd>
   </dl>
   <dl id="mobile" hidden>
+    <dt>邀请 / 传送到队友</dt><dd>点「房间」</dd>
     <dt>移动 / 加速</dt><dd>左摇杆，推到底加速</dd>
     <dt>转动视角</dt><dd>在画面右侧滑动</dd>
     <dt>开炮</dt><dd>按住炮键，滑动瞄准</dd>
@@ -134,14 +161,14 @@
     <dt>商铺直达</dt><dd>点左上「逛商铺」选店名</dd>
     <dt>传送 / 换校</dt><dd>点小地图 / 左上校名</dd>
   </dl>
-  <a class="solid" href="play.html"><svg><use href="#play"/></svg>开始游戏</a>
+  <a class="solid" href="team/"><svg><use href="#play"/></svg>进入联机大厅</a>
  </div>
 </dialog>
 <dialog id="send" aria-labelledby="send-title">
  <div class="box">
   <button class="close" type="button" aria-label="关闭分享" data-close><svg><use href="#close"/></svg></button>
   <h2 id="send-title">分享给朋友</h2>
-  <p class="intro">扫码或打开链接，直接选版本游玩。</p>
+  <p class="intro">扫码打开游戏首页。邀请朋友进同一局，请在游戏内点「房间」复制邀请链接。</p>
   <img class="qr" src="assets/qr.png" alt="奶娃飞行队游戏首页二维码" width="210" height="210" loading="lazy">
   <input aria-label="游戏链接" id="address" value="https://hhhbby.github.io/naiwa-campus/" readonly>
   <button type="button" id="copyLink" class="solid"><svg><use href="#copy"/></svg><span aria-live="polite">复制链接</span></button>

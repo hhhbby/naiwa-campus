@@ -1,6 +1,26 @@
 # 奶娃飞行队 · 飞越八校
 
-[打开游戏厅](https://hhhbby.github.io/naiwa-campus/) · [八校实机对照](https://hhhbby.github.io/naiwa-campus/compare.html) · [建模依据和精度说明](campus-sources.md)
+[打开游戏厅](https://hhhbby.github.io/naiwa-campus/) · [创建房间](https://hhhbby.github.io/naiwa-campus/team/) · [输入房间号](https://hhhbby.github.io/naiwa-campus/team/#join) · [精细版单机](https://hhhbby.github.io/naiwa-campus/team/?solo=1) · [原版单机](https://hhhbby.github.io/naiwa-campus/play.html) · [地图依据和三校近景](campus-sources.md)
+
+## 和朋友一起玩
+
+1. 房主选学校、角色，点 **创建并进入**。从房间面板复制 10 位房间号或邀请链接。
+2. 朋友点 **加入房间**，填房间号，选自己的角色。房间最多 6 人，含房主。也可打开邀请链接直接选角。
+3. 进游戏按 **L** 或点在线人数查看房间。点队友就能传送到对方附近。按 **J** 换角色，允许重复。**C** 全员换校、**R** 全员修复由房主操作。打开菜单时其他玩家仍可继续玩。
+
+同一房间共享位置、角色、武器、命中、楼体断裂、落地残骸、弹坑和修复状态。后来加入的人会自动接收已发生的破坏。弱网时可以看房间面板中的同步进度。行人、短暂烟尘、画质和音频由每台设备自行处理。联机使用内置角色，自选 GLB 留在本机单人模式。
+
+房间是临时的。请房主保持游戏页在线，避免手机锁屏或切到后台。房主退出、刷新或长时间失联后需重新开房。只把号码或邀请链接分享给朋友，知道号码的人都能加入。建议使用昵称。联机时请用 HTTPS 或本机地址，推荐在 Chrome、Edge、Safari 等系统浏览器中横屏游玩。
+
+配对采用 [EMQX](https://www.emqx.com/en/mqtt/public-mqtt5-broker) 和 [HiveMQ](https://www.hivemq.com/mqtt/public-mqtt-broker/) 的公共 WebSocket 服务，房间消息以房间号派生的密钥加密。直连使用 [WebRTC 数据通道](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API/Using_data_channels) 与 [Cloudflare STUN](https://developers.cloudflare.com/realtime/turn/faq/)。直连受限时会尝试通过公共服务低频同步。公共服务和队友在建立连接时可能获知网络地址。网络屏蔽或服务停机可能影响开房和加入。遇到问题可换网络并让双方刷新到同一版本。单机不连接房间服务。
+
+## 看看新场景
+
+直接走进[安工程一食堂广场](https://hhhbby.github.io/naiwa-campus/team/?solo=1&school=AHPU&stop=17)、[河海逸夫图书馆](https://hhhbby.github.io/naiwa-campus/team/?solo=1&school=HHU&stop=2)或[内大主楼喷泉](https://hhhbby.github.io/naiwa-campus/team/?solo=1&school=IMU&stop=2)。[精细版离线文件](https://hhhbby.github.io/naiwa-campus/downloads/solo.html)可另存为 HTML。三个校区的照片依据、取景点和估算范围见[建模记录](campus-sources.md)。
+
+## 原版单机与商铺
+
+[八校实机对照](https://hhhbby.github.io/naiwa-campus/compare.html)
 
 电脑、手机浏览器均可游玩，手机推荐横屏。粒子写实版和地图版共用 163 个地标，另有 61 个商铺区域、283 个可以直接到达的店面和档口，另外两款早期游戏保留四校内容。
 
@@ -23,7 +43,7 @@
 | --- | --- |
 | [![安工程西区](assets/stops/AHPU-m01-film.jpg)](https://hhhbby.github.io/naiwa-campus/play.html?school=AHPU&market=1) | [![列车咖啡屋](assets/stops/ECJTU-11-film.jpg)](https://hhhbby.github.io/naiwa-campus/play.html?school=ECJTU&stop=11) |
 
-## 操作
+## 单机操作
 
 - WASD 移动，Shift 加速，移动鼠标转向。按住 Alt 显示指针，松开恢复转向。普通电脑窗口下方还可用鼠标点选武器。
 - 左键开炮，按一次 G 开红眼，再按一次关闭。双击空格进入或退出飞行，空格上升，X 下降。

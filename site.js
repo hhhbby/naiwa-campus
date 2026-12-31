@@ -41,6 +41,15 @@ if(navigator.share){
   });
 }
 
+for(const b of document.querySelectorAll('[data-photo]')){
+  b.addEventListener('click',()=>{
+    for(const candidate of document.querySelectorAll('[data-photo]')){
+      candidate.setAttribute('aria-pressed',candidate===b);
+      one(candidate.getAttribute('aria-controls')).hidden=candidate!==b;
+    }
+  });
+}
+
 // While the visitor chooses a campus, warm one version of the game. The
 // response carries a cache key that changes on each engine update.
 function warmGame(){
@@ -69,17 +78,19 @@ function warmGame(){
       try{
         const page=await fetch(href,{priority:'low'});
         if(!page.ok||document.hidden)return;
-        const entry=(await page.text()).match(/src="(assets\/game\/(play|map)\.js\?v=[a-f0-9]{12})"/);
-        if(!entry||!href.startsWith(entry[2]+'.html')||document.hidden)return;
-        loading=entry[2];
+        const entry=(await page.text()).match(/src="(assets\/game\/(play|map|coop)\.js\?v=[a-f0-9]{12})"/);
+        if(!entry||document.hidden)return;
+        const path=entry[2]==='coop'?'team/':entry[2]+'.html';
+        if(!href.startsWith(path))return;
+        loading=path;
         link.onload=link.onerror=finish;
-        link.rel='prefetch';link.as='script';link.href=entry[1];document.head.append(link);
+        link.rel='prefetch';link.as='script';link.href=new URL(entry[1],page.url).href;document.head.append(link);
       }catch{finish()}
     },delay);
   }
   function interest(e){
     const href=e.target.closest?.('a')?.getAttribute('href');
-    if(href&&/^(play|map)\.html(?:$|\?)/.test(href))schedule(href,200);
+    if(href&&/^(?:(play|map)\.html|team\/)(?:$|\?|#)/.test(href))schedule(href,200);
   }
   document.addEventListener('focusin',interest);
   document.addEventListener('pointerover',interest);
@@ -94,17 +105,17 @@ function warmGame(){
     const again=a.href===destination;
     cancel();
     if(again||!status||!loading||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.altKey||e.shiftKey||
-       a.target||a.hasAttribute('download')||!a.getAttribute('href')?.startsWith(loading+'.html'))return;
+       a.target||a.hasAttribute('download')||!a.getAttribute('href')?.startsWith(loading))return;
     e.preventDefault();
     a.closest('dialog')?.close();
     const school=a.closest('.school-card')?.querySelector('h3')?.textContent;
     status.querySelector('span').textContent='正在进入'+(school||'游戏')+'…';
     destination=a.href;status.hidden=false;
-    fallback=setTimeout(finish,3600);
+    fallback=setTimeout(finish,1500);
   });
   status?.querySelector('button')?.addEventListener('click',cancel);
   document.addEventListener('keydown',e=>{if(e.key==='Escape')cancel()});
   window.addEventListener('pagehide',()=>{clearTimeout(pending);loading='';cancel()});
-  window.addEventListener('load',()=>{if(!pending)schedule('play.html',800)},{once:true});
+  // A deliberate hover warms only the chosen edition. No room is joined here.
 }
 warmGame();

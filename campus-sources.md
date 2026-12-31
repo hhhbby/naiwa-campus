@@ -17,6 +17,18 @@
 
 **精度说明**　体块按楼翼拆分，一栋楼可能有多个体块。位置与方向取自图件，形状用矩形、多段线和圆弧简化。不同图件年份和透视有差别，规划图上未在影像中确认的规划项目没有照单全建。楼层、立面细部、颜色、绿化密度、门柱尺度、街景装饰和室内楼板为美术近似。校门和射击距离为游戏视角做了调整。没有室内实测、逐栋测绘和实时路况数据，不宜拿来导航或作工程依据。
 
+## 好友房间与精细版的三校近景
+
+首页有 12 个机内取景点。下列入口可以直达同一处单机场景，联机可用地图传送到对应地标。
+
+| 校区 | 进游戏看 | 还原依据与细节 |
+| --- | --- | --- |
+| 安徽工程大学 · 芜湖校本部 | [正门](https://hhhbby.github.io/naiwa-campus/team/?solo=1&school=AHPU&stop=1) · [图书馆](https://hhhbby.github.io/naiwa-campus/team/?solo=1&school=AHPU&stop=2) · [六艺广场](https://hhhbby.github.io/naiwa-campus/team/?solo=1&school=AHPU&stop=6) · [第一食堂](https://hhhbby.github.io/naiwa-campus/team/?solo=1&school=AHPU&stop=17) | 对照[校园风光](https://www.ahpu.edu.cn/11275/list.htm)和[校园导览](https://www.ahpu.edu.cn/2022/0902/c3a178599/page.htm)，调整门岗、护栏、通道、塔楼轮廓、玻璃带和一教外廊。[西区师生服务中心广场](https://hqbz.ahpu.edu.cn/2025/1202/c7113a260498/page.htm)和[航拍及工程训练中心](https://xcb.ahpu.edu.cn/2025/1215/c334a261848/page.htm)用于核对食堂台阶、门前空地、花台和训练楼立面。 |
+| 河海大学 · 江宁校区 | [南门](https://hhhbby.github.io/naiwa-campus/team/?solo=1&school=HHU&stop=1) · [逸夫图书馆](https://hhhbby.github.io/naiwa-campus/team/?solo=1&school=HHU&stop=2) · [小浪底广场](https://hhhbby.github.io/naiwa-campus/team/?solo=1&school=HHU&stop=24) · [博学楼](https://hhhbby.github.io/naiwa-campus/team/?solo=1&school=HHU&stop=5) | 对照[校方航拍](https://www.hhu.edu.cn/2024/0111/c291a272312/page.psp)、[基建处影像](https://jjc.hhu.edu.cn/5602/list.htm)、[图书馆扩建资料](https://www.hhu.edu.cn/2017/1030/c9801a157810/page.htm)与[小浪底广场资料](https://www.hhu.edu.cn/2012/0617/c322a1822/page.htm)，细化南门挑檐和闸口、图书馆玻璃入口、台阶、北侧圆洞以及水池铺装。 |
+| 内蒙古大学 · 北校区 | [校名墙](https://hhhbby.github.io/naiwa-campus/team/?solo=1&school=IMU&stop=1) · [主楼喷泉](https://hhhbby.github.io/naiwa-campus/team/?solo=1&school=IMU&stop=2) · [综合楼](https://hhhbby.github.io/naiwa-campus/team/?solo=1&school=IMU&stop=3) · [桃李湖](https://hhhbby.github.io/naiwa-campus/team/?solo=1&school=IMU&stop=4) | 参考[校名墙照片](https://gaokao.eol.cn/jiazhang/zhukao/202305/t20230530_2420637.shtml)、[主楼改造记录](https://hqc.imu.edu.cn/info/1022/1740.htm)、[招生网图集](https://zhaosheng.imu.edu.cn/info/1008/1108.htm)与[校方校园风光](https://news.imu.edu.cn/gynd/tsnd/xyfg.htm)，沿弧墙布置多语题字，按改造后的红白立面细化主楼，补充综合楼穹顶、柱廊、喷泉和湖岸步道。 |
+
+三校沿用下列地图的建筑与路网底图。新细节包括窗框、遮阳构件、玻璃反射、缘石、排水口和盲道。墙面附属件随相应结构破坏，喷泉水流与喷头状态联动。外墙材质、栏杆间距、门窗数量和植物位置为基于照片的近似。照片没有覆盖的区域按游戏尺度简化。页面预览取自游戏，校方照片仅用于校对。
+
 ## 安徽工程大学
 
 沿用北京中路老校区。以[校方总平面图](https://www.ahpu.edu.cn/11288/list.htm)确认校园分区，结合[迎新校园地图](https://yx.ahpu.edu.cn/2021/0803/c8337a158356/page.htm)、[校方景观命名资料](https://xcb.ahpu.edu.cn/_t572/2011/0308/c6834a279528/page.htm)与影像定位现状。正门、中央道路、西北水域和越过校区分隔道路的天桥共用同一坐标系。总平面图包含规划内容，发布时间不等于测图时间。老校区的中央林荫道按影像和照片中可见的建成道路描绘，东侧按天桥和已建建筑衔接。
