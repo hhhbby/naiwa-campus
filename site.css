@@ -1,4 +1,4 @@
-@font-face{font-family:Campus;src:url(assets/display.woff2?v=6) format('woff2');font-weight:900;font-display:swap}
+@font-face{font-family:Campus;src:url(assets/display.woff2?v=8) format('woff2');font-weight:900;font-display:swap}
 :root{--ink:#112f39;--teal:#006e64;--page:#f4f8f7;--edge:#dae6e4;--title:Campus,"Microsoft YaHei","PingFang SC",sans-serif;font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;color:var(--ink);background:var(--page);color-scheme:light}
 *{box-sizing:border-box}
 body,p,h1,h2,h3,dl,dd{margin:0}
@@ -132,7 +132,7 @@ dd{text-align:right;font-weight:650}
 .hub>.row>a{display:flex;align-items:center;gap:6px;font-size:14px;font-weight:700;color:var(--teal);padding:5px 0 5px 6px}
 .hub>.row>a:hover,footer a:hover{text-decoration:underline}
 .hub>.row>a svg{width:16px}
-.campuses{display:grid;gap:14px 20px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.campuses{display:grid;gap:14px 16px;grid-template-columns:repeat(4,minmax(0,1fr))}
 .campuses a{display:flex;align-items:center;gap:clamp(10px,1.16vw,17px);overflow:hidden;min-width:0;border:1px solid var(--edge);border-radius:17px;background:#fff;box-shadow:0 4px 9px #18402e06;transition:transform .19s,box-shadow .19s}
 .campuses a>div{flex:0 0 38%;position:relative;align-self:stretch}
 .campuses img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
@@ -143,6 +143,15 @@ dd{text-align:right;font-weight:650}
 .campuses a>svg{width:17px;margin-left:auto;margin-right:16px;color:#087f72}
 .campuses a:hover{transform:translateY(-3px);box-shadow:0 9px 19px #16363113;border-color:#7ac9b4}
 .campuses a:hover>svg{color:#00594e}
+@media(min-width:1021px){
+ .campuses a{gap:10px}
+ .campuses a>div{flex-basis:36%}
+ .campuses a>svg{width:14px;margin-right:10px}
+ .campuses h3{font-size:clamp(16px,1.38vw,18px)}
+ .campuses p{font-size:12px}
+ .campuses section{padding:17px 0}
+}
+@media(min-width:1021px) and (max-width:1179px){.campuses a>svg{display:none}}
 @media(max-width:1020px){
  .campuses{gap:13px;grid-template-columns:repeat(2,minmax(0,1fr))}
  .campuses h3{font-size:18px}

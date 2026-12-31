@@ -1,17 +1,45 @@
-# 奶娃飞行队 3D · 六校地图依据
+# 奶娃飞行队 3D · 八校地图依据
 
 主路、主要建筑组团、运动场和水体按公开图件与北向影像手工描绘。校名、道路和地标用校园图和学校资料核对。游戏中的场景、小地图、传送和碰撞共用同一组数据。
 
 | 校区 | 建筑体块 | 线形路径 | 传送点 | 可在游戏里核对的地点 |
 | --- | ---: | ---: | ---: | --- |
-| 安徽工程大学 · 芜湖校本部 | 140 | 58 | 14 | 正门、图书馆、六艺广场、师生活动中心、两片田径场、东区天桥、一教、体育馆 |
-| 浙江财经大学 · 下沙校区 | 45 | 40 | 10 | 南 1 门、风华广场、图书馆、学涯湖、9 号楼、东西体育场 |
-| 华东交通大学 · 南昌本部双港北区 | 69 | 54 | 11 | 天佑门、北区图书馆、教 26、教 31、北区田径场、轨道交通基地 |
-| 河北农业大学 · 保定东校区 | 62 | 34 | 11 | 三丰路南门、综合楼、图书馆、大礼堂、计算中心、西侧运动场、府河 |
-| 河海大学 · 江宁校区 | 97 | 61 | 23 | 佛城西路南门、逸夫图书馆、小浪底、三峡广场、东湖、叠翠山、博学楼、西操场转轮 |
-| 内蒙古大学 · 北校区 | 90 | 59 | 20 | 大学西街南门、主楼、综合楼、桃李湖、蒙古学学院、中心花园、经管院、校训石 |
+| 安徽工程大学 · 芜湖校本部 | 140 | 58 | 16 | 正门、图书馆、六艺广场、师生活动中心、两片田径场、东区天桥、一教、体育馆 |
+| 浙江财经大学 · 下沙校区 | 45 | 40 | 11 | 南 1 门、风华广场、图书馆、学涯湖、9 号楼、东西体育场 |
+| 华东交通大学 · 南昌本部双港北区 | 69 | 54 | 12 | 天佑门、北区图书馆、教 26、教 31、北区田径场、轨道交通基地 |
+| 河北农业大学 · 保定东校区 | 63 | 37 | 14 | 三丰路南门、综合楼、图书馆、大礼堂、计算中心、西侧运动场、府河 |
+| 河海大学 · 江宁校区 | 97 | 61 | 24 | 佛城西路南门、逸夫图书馆、小浪底、三峡广场、东湖、叠翠山、博学楼、西操场转轮 |
+| 内蒙古大学 · 北校区 | 90 | 59 | 21 | 大学西街南门、主楼、综合楼、桃李湖、蒙古学学院、中心花园、经管院、校训石 |
+| 洛阳师范学院 · 伊滨校区 | 149 | 88 | 28 | 礼仪门、二重门、太学广场、图书馆、月明湖、成均楼、立雪门、四座餐厅 |
+| 烟台大学 · 北校区 | 157 | 83 | 30 | 滨海中路东门、科技馆钟楼、烟雨亭、三元湖、国旗广场、承先图书馆、孺子牛、海滩 |
 
 **精度说明**　体块按楼翼拆分，一栋楼可能有多个体块。位置与方向取自图件，形状用矩形、多段线和圆弧简化。不同图件年份和透视有差别，规划图上未在影像中确认的规划项目没有照单全建。楼层、立面细部、颜色、绿化密度、门柱尺度、街景装饰和室内楼板为美术近似。校门和射击距离为游戏视角做了调整。没有室内实测、逐栋测绘和实时路况数据，不宜拿来导航或作工程依据。
+
+## 安徽工程大学
+
+沿用北京中路老校区。以[校方总平面图](https://www.ahpu.edu.cn/11288/list.htm)确认校园分区，结合[迎新校园地图](https://yx.ahpu.edu.cn/2021/0803/c8337a158356/page.htm)、[校方景观命名资料](https://xcb.ahpu.edu.cn/_t572/2011/0308/c6834a279528/page.htm)与影像定位现状。正门、中央道路、西北水域和越过校区分隔道路的天桥共用同一坐标系。总平面图包含规划内容，发布时间不等于测图时间。老校区的中央林荫道按影像和照片中可见的建成道路描绘，东侧按天桥和已建建筑衔接。
+
+- [校方校园导览](https://www.ahpu.edu.cn/2022/0902/c3a178599/page.htm)与[校园风光](https://www.ahpu.edu.cn/11275/list.htm)用来校对正门、图书馆东立面、一教黄墙与屋顶字、I ♥ AHPU、湖边宿舍、橙色圆厅和体育馆红檐。门内侧校训对照[学校资料](https://www.ahpu.edu.cn/11/list.htm)。
+- [图书综合楼建设资料](https://www.ahpu.edu.cn/2014/0901/c3a22496/page.htm)用于区分 18 层塔楼与 6 层裙楼。[工程建设资料](https://www.ahpu.edu.cn/2022/1228/c3a186053/page.htm)用于核对工程训练中心及其周边楼组。
+- [景观命名说明](https://xcb.ahpu.edu.cn/_t572/2011/0308/c6834a6262/page.psp)和[校园景观介绍](https://www.ahpu.edu.cn/tyxy/2025/0710/c3041a252099/page.htm)用于校对风行湖、六艺柱和源泉。广场花坛、三孔桥与铺地按图片的可见比例简化。四教的院落和占地按地图，窗格和门廊采用通用教学楼立面。
+
+## 浙江财经大学
+
+[2026 年招生章程](https://zs.zufe.edu.cn/info/1075/4746.htm)注明全日制本科新生在下沙校区就读，另见[计算机专业资料](https://info.zufe.edu.cn/info/1329/17106.htm)。以[学校信息公开网校园图](https://open.zufe.edu.cn/info/2005/1109.htm)对照路网、水体和教学楼编号。校门及广场参考[学校位置与入口照片](https://english.zufe.edu.cn/About_ZUFE1/Location.htm)和[风华校园雕塑资料](https://jsc.zufe.edu.cn/info/1003/1124.htm)。对照[南侧入口照片](https://english.zufe.edu.cn/images/xxfjt.jpg)修正校名石的缺角、金字、绿化岛及对景视线。按[下沙校区风貌](https://www.zufe.edu.cn/zufe2015/zcgk/xyfm1/xsxq.htm)和影像校对风华广场扇形水面、雕塑、图书馆幕墙与侧翼。
+
+## 华东交通大学
+
+选南昌双港校本部的北区。[学院简介](https://xgxy.ecjtu.edu.cn/xygk/xyjj.htm)列有计算机科学与技术系，[校方迎新报道](https://www.ecjtu.edu.cn/info/1053/45182.htm)记录北区信工学院迎新点，[本科生转专业公示](https://xgxy.ecjtu.edu.cn/info/1013/93307.htm)也指向北区教 26 栋。以上资料用于确认主要教学区域，各年级具体课程或宿舍可能有差异。
+
+按[学校校园地图](https://www.ecjtu.edu.cn/gyjd/xydt.htm)北半部分描绘，参照[教 26 有关资料](https://hqbzc.ecjtu.edu.cn/info/1170/4480.htm)、[校园风采](https://jgxy.ecjtu.edu.cn/index/xyfc1.htm)和[校庆校园资料](https://www.ecjtu.edu.cn/xqw/info/1003/1051.htm)校对。天佑门的竖排校名立于通道旁。
+
+[北区图书馆](https://jjc.ecjtu.edu.cn/info/1041/4951.htm)、[31 号教学楼](https://www.ecjtu.edu.cn/info/1007/26634.htm)、[26 号教学楼](https://jjc.ecjtu.edu.cn/info/1041/5031.htm)分别建模。26 号楼的层数参照[校方施工报道](https://jjc.ecjtu.edu.cn/info/1038/7892.htm)，取地上 10 层。轨道交通基地按地图描绘轨道走向。
+
+## 河北农业大学
+
+按[2025 年新生院系专业分布](https://www.sohu.com/a/926143633_121106842)中东校区信息科学与技术学院的普通本科计算机科学与技术专业选址，核对[学院位置](https://ditu.amap.com/place/B013801641)。此处指保定本部该专业，不包含其他校区、独立学院或合作培养项目。未见将该专业另行迁出的更新分布表。
+
+对照[东校区导览图所在的入学指南](https://www.sohu.com/a/411639723_120067633)、[后续校园介绍](https://www.sohu.com/a/926521610_121106842)和[校门图像](https://m.baike.com/wikiid/7229204755909001231)。导览图较早，现状轮廓以能辨识的影像为准。[南门正面照片](https://img.hlsok.com/uploads/2023-02-16/1676517603_21896970.png)用于校对浅绿色校名墙、绿化带、综合楼两侧白色竖塔、成对方窗和横向深色窗带。红楼、图书馆、大礼堂等保留导览图的位置和大致朝向，窗格与屋面按简化形体表达。
 
 ## 河海大学 · 南京江宁校区
 
@@ -31,36 +59,37 @@
 - [蒙古学学院](https://mgx.imu.edu.cn/xygk/xyjj.htm)及[逸夫楼入口照片](https://yz.kaoyan.com/imu/zixun/31/379582/index_16.html)用于转角门厅、台阶、侧坡和金色字样。[经管院资料](https://jjglzhsyzx.imu.edu.cn/)、[计算机学院照片](https://ccs.imu.edu.cn/info/1052/1265.htm)和[校园风光](https://news.imu.edu.cn/gynd/tsnd/xyfg.htm)用于门廊、窗格、校名和院名。
 - [校园景观记述](https://news.imu.edu.cn/article/newsx/zh00250.htm)记录了校训石、桃李湖碑石等景物的大致位置，属历史资料。[学校宣传部文章](https://xcb.imu.edu.cn/info/1078/1244.htm)与[学校照片](https://news.imu.edu.cn/gynd/tsnd/15.htm)用于中心花园骑马像。小型景物的位置为游戏近似，石上细字及所有蒙文题刻尚未逐字核验。
 
-## 两处新校区的取舍
+## 洛阳师范学院 · 伊滨校区
 
-新增的 29 处河海路牌和 21 处内大路牌是游戏导览。箭头按目标在地图中的方位计算，不表示实地交通管制或最短路线。两校能从照片读出的代表性文字按所在立面制作。只查到楼名时，用清晰的游戏门牌标识目的地。门牌位置、字体、标志、立面配色及道路标牌的样式和数量均有简化，未复原全部墙面小字、临时横幅和实时变化的店面。
+[饮食服务中心全校平面图](https://sites.lynu.edu.cn/ysfwzx/yczn.htm)给出四个餐厅、学生园区和主体建筑的位置。[学校复试路线图](https://sites.lynu.edu.cn/ggwy/info/1171/7558.htm)和[研究生招生公告](https://sites.lynu.edu.cn/yjs_xk/info/1004/2332.htm)用来校核校门、成均楼、太学广场、金谷大道、问礼大道、立雪大道和成均大道。礼仪门向北，经二重门、广场抵达图书馆。立雪门和东南门另建。楼体取地面投影，保留教学区的院落，不把相邻楼翼之间的通道封死。
+
+- 参照基建处的[分期建设资料](https://sites.lynu.edu.cn/xjb/info/1002/1138.htm)和[校园设计理念](https://sites.lynu.edu.cn/xjb/info/1003/1012.htm)判断图中哪些属于规划。东北、东南尚不能核实的建筑留空。旧图上的拟建医院未作为现状放入。
+- [校方课程图文第 10 页](https://sites.lynu.edu.cn/__local/1/03/20/6837036315FDBA78DC75BBF5DE5_4B0F69AB_5C6FC.pdf#page=10)和[门区正面照片](https://sites.lynu.edu.cn/flswzx/htgllink/htgl.htm)用于礼仪门两侧阙台、檐口、栅格和校名墙的比例。参考[校方风光](https://www.lynu.edu.cn/xxgk/xyfg.htm)、[基建处校园美景](https://sites.lynu.edu.cn/xjb/xymj.htm)和[校园全景](https://www.lynu.edu.cn/)复原图书馆朝广场和朝湖的两面、月明湖岛岸与亭子、宿舍园区、塔楼和连廊。
+- 以 17 级 Web Mercator 影像中像素 (27271419, 13331932) 为局部图框起点。当地每像素约 0.983 米。对齐校门、楼间空地和水岸，再按高一级影像校对运动场与附楼。
+
+## 烟台大学 · 北校区
+
+选用清泉路 30 号校本部。[学校公布的平面图](https://www.ytu.edu.cn/info/1085/9408.htm)与[南门方向的总图](https://sie.ytu.edu.cn/chi2027.pdf#page=1)确定地名和分区。把 17 级影像从像素 (28096868, 13003879) 截取后以局部点 (785, 855) 为中心顺时针旋转 5.6°，每像素约 0.948 米。按道路、三元湖岸线和球场校正，游戏中再转回北向。海滩和离岸波浪为视觉近似，潮位会改变实际水际线。
+
+- [东门设计回顾](https://www.ytu.edu.cn/info/1043/9869.htm)和[校名题字资料](https://www.ytu.edu.cn/info/1043/9318.htm)用于海侧帆形拱顶、立柱、拉索和校名墙。西门按[铜钟资料](https://www.ytu.edu.cn/info/1043/9451.htm)制作，另查阅了[西北门](https://www.ytu.edu.cn/info/1043/14943.htm)和[孺子牛](https://www.ytu.edu.cn/info/1043/9464.htm)。[银海路南门](https://ditu.amap.com/place/B02170RFEM)与东门分设。
+- [学校的南北轴线介绍](https://www.ytu.edu.cn/info/1043/10482.htm)和[校方手册的建筑图，第 2、6、7、13、14 页](https://yjs.ytu.edu.cn/__local/7/B6/D6/1BCC630627762D2485F90B28CCB_BA7A098C_211AD2.pdf?e=.pdf#page=2)用于国旗广场、逸夫图书馆和综合楼的跨路连廊、承先图书馆、科技馆钟楼和湖上拱桥。参考[三元湖](https://www.ytu.edu.cn/info/1043/9449.htm)、[烟雨亭](https://www.ytu.edu.cn/info/1043/9314.htm)与[湖畔风光](https://www.ytu.edu.cn/info/1044/22158.htm)区分岛、岸和亭。
+- [校方导向系统介绍](https://www.ytu.edu.cn/info/1043/21937.htm)给出 22 块一级牌、12 块二级牌及木色、石色、金属浪花等元素。游戏内 34 块导向牌有正面去向和背面带当前位置的简图，校训字样见[文化标识](https://www.ytu.edu.cn/xxgk/whbs.htm)。各牌的坐标和箭头按游戏路口设置，不保证和校内逐块对应。
+
+## 其余六校本轮补充核验
+
+- 安工程的深色「源泉」三面雕刻、水池和远处三孔桥参考[六艺广场正面照片](https://www.ahpu.edu.cn/tyxy/2025/0710/c3041a252099/page.htm)。浙财两段木桥、黑天鹅和荷叶参考[校园风光](https://www.zufe.edu.cn/info/1058/13872.htm)与[后勤服务中心的记录](https://hq.zufe.edu.cn/info/1004/11498.htm)。
+- 华交双港北区的机车、车厢和实训线分开制作，参考[机车照片](https://jgxy.ecjtu.edu.cn/index/xyfc1.htm)、[学校现场图](https://www.ecjtu.edu.cn/info/1053/7623.htm)与[轨道交通实训基地介绍](https://gdjt.ecjtu.edu.cn/sjjx/zhsxjd.htm)。河北农大重新描绘了西侧足球场和半亩塘，依据[校方校园文化介绍](https://xyh.univs.cn/a/xyh_xyh_hbnydx/240327/1881226.shtml)制作亭、题石和 78 块碑。无法辨读的碑文留空。
+- 河海的北侧圆窗、圆筒屋面和水池两岸参照[校友会照片](https://alumni.hhu.edu.cn/xyfj/list1.htm)与[小浪底台阶](https://ngy.hhu.edu.cn/2021/0918/c10413a228220/page.htm)。内大主楼前喷泉、飞碟形广场灯、树列和花盆参考[学校图片集](https://news.imu.edu.cn/gynd/tsnd/xyfg.htm)。
+
+## 文字与导览的取舍
+
+八个校区的 186 处路牌是游戏导览。箭头按目标在地图中的方位计算，不表示实地交通管制或最短路线。各校能从照片读出的代表性文字按所在立面制作。只查到楼名时，用清晰的游戏门牌标识目的地。门牌位置、字体、标志、立面配色及道路标牌的样式和数量均有简化，未复原全部墙面小字、临时横幅和实时变化的店面。
 
 道路辅助核对使用 © [OpenStreetMap 贡献者](https://www.openstreetmap.org/copyright) 的 ODbL 数据，通过 [OpenFreeMap](https://openfreemap.org/) 查阅。影像参照 [Esri World Imagery](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer)。两版游戏共用手工描绘的几何和地点数据，浏览器不请求第三方底图。
 
-## 原有四个校区
+## 几何数据和检查方法
 
-### 安徽工程大学
-
-沿用北京中路老校区。以[校方总平面图](https://www.ahpu.edu.cn/11288/list.htm)确认校园分区，结合[迎新校园地图](https://yx.ahpu.edu.cn/2021/0803/c8337a158356/page.htm)、[校方景观命名资料](https://xcb.ahpu.edu.cn/_t572/2011/0308/c6834a279528/page.htm)与影像定位现状。正门、中央道路、西北水域和越过校区分隔道路的天桥共用同一坐标系。总平面图包含规划内容，发布时间不等于测图时间。老校区的中央林荫道按影像和照片中可见的建成道路描绘，东侧按天桥和已建建筑衔接。
-
-- [校方校园导览](https://www.ahpu.edu.cn/2022/0902/c3a178599/page.htm)与[校园风光](https://www.ahpu.edu.cn/11275/list.htm)用来校对正门、图书馆东立面、一教黄墙与屋顶字、I ♥ AHPU、湖边宿舍、橙色圆厅和体育馆红檐。门内侧校训对照[学校资料](https://www.ahpu.edu.cn/11/list.htm)。
-- [图书综合楼建设资料](https://www.ahpu.edu.cn/2014/0901/c3a22496/page.htm)用于区分 18 层塔楼与 6 层裙楼。[工程建设资料](https://www.ahpu.edu.cn/2022/1228/c3a186053/page.htm)用于核对工程训练中心及其周边楼组。
-- [景观命名说明](https://xcb.ahpu.edu.cn/_t572/2011/0308/c6834a6262/page.psp)和[校园景观介绍](https://www.ahpu.edu.cn/tyxy/2025/0710/c3041a252099/page.htm)用于校对风行湖、六艺柱和源泉。广场花坛、三孔桥与铺地按图片的可见比例简化。四教的院落和占地按地图，窗格和门廊采用通用教学楼立面。
-
-### 浙江财经大学
-
-[2026 年招生章程](https://zs.zufe.edu.cn/info/1075/4746.htm)注明全日制本科新生在下沙校区就读，另见[计算机专业资料](https://info.zufe.edu.cn/info/1329/17106.htm)。以[学校信息公开网校园图](https://open.zufe.edu.cn/info/2005/1109.htm)对照路网、水体和教学楼编号。校门及广场参考[学校位置与入口照片](https://english.zufe.edu.cn/About_ZUFE1/Location.htm)和[风华校园雕塑资料](https://jsc.zufe.edu.cn/info/1003/1124.htm)。对照[南侧入口照片](https://english.zufe.edu.cn/images/xxfjt.jpg)修正校名石的缺角、金字、绿化岛及对景视线。按[下沙校区风貌](https://www.zufe.edu.cn/zufe2015/zcgk/xyfm1/xsxq.htm)和影像校对风华广场扇形水面、雕塑、图书馆幕墙与侧翼。
-
-### 华东交通大学
-
-选南昌双港校本部的北区。[学院简介](https://xgxy.ecjtu.edu.cn/xygk/xyjj.htm)列有计算机科学与技术系，[校方迎新报道](https://www.ecjtu.edu.cn/info/1053/45182.htm)记录北区信工学院迎新点，[本科生转专业公示](https://xgxy.ecjtu.edu.cn/info/1013/93307.htm)也指向北区教 26 栋。以上资料用于确认主要教学区域，各年级具体课程或宿舍可能有差异。
-
-按[学校校园地图](https://www.ecjtu.edu.cn/gyjd/xydt.htm)北半部分描绘，参照[教 26 有关资料](https://hqbzc.ecjtu.edu.cn/info/1170/4480.htm)、[校园风采](https://jgxy.ecjtu.edu.cn/index/xyfc1.htm)和[校庆校园资料](https://www.ecjtu.edu.cn/xqw/info/1003/1051.htm)校对。天佑门的竖排校名立于通道旁。
-
-[北区图书馆](https://jjc.ecjtu.edu.cn/info/1041/4951.htm)、[31 号教学楼](https://www.ecjtu.edu.cn/info/1007/26634.htm)、[26 号教学楼](https://jjc.ecjtu.edu.cn/info/1041/5031.htm)分别建模。26 号楼的层数参照[校方施工报道](https://jjc.ecjtu.edu.cn/info/1038/7892.htm)，取地上 10 层。轨道交通基地按地图描绘轨道走向。
-
-### 河北农业大学
-
-按[2025 年新生院系专业分布](https://www.sohu.com/a/926143633_121106842)中东校区信息科学与技术学院的普通本科计算机科学与技术专业选址，核对[学院位置](https://ditu.amap.com/place/B013801641)。此处指保定本部该专业，不包含其他校区、独立学院或合作培养项目。未见将该专业另行迁出的更新分布表。
-
-对照[东校区导览图所在的入学指南](https://www.sohu.com/a/411639723_120067633)、[后续校园介绍](https://www.sohu.com/a/926521610_121106842)和[校门图像](https://m.baike.com/wikiid/7229204755909001231)。导览图较早，现状轮廓以能辨识的影像为准。[南门正面照片](https://img.hlsok.com/uploads/2023-02-16/1676517603_21896970.png)用于校对浅绿色校名墙、绿化带、综合楼两侧白色竖塔、成对方窗和横向深色窗带。红楼、图书馆、大礼堂等保留导览图的位置和大致朝向，窗格与屋面按简化形体表达。
+- 影像参考为 [Esri World Imagery](https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer)，各区域拍摄日期可能不同。游戏不会联网读取影像。交付物中的建筑和路网为自行绘制的简化几何，未打包校方底图、照片或影像瓦片。
+- 八份数据分别在 `models/ahpu.mjs`、`models/zufe.mjs`、`models/ecjtu.mjs`、`models/hebau.mjs`、`models/hhu.mjs`、`models/imu.mjs`、`models/lynu.mjs` 和 `models/ytu.mjs`。`school.mjs` 以各校门为局部原点，向东为正 X，向北为负 Z，向上为正 Y。角度按平面图顺时针记。原始输入的第 3、4 项为体块宽深。`unit` 为当地每个参考像素折算的近似米数。
+- 结构与显示只复用材质、建筑构件、树种和球场等生成工具。八校分别存有路线折点、建筑的位置与朝向、水岸多边形、操场与广场轮廓。建筑几何在生成后才传给移动、瞄准与破坏逻辑。原四座校区的主要立面分别位于 `models/wuhu.mjs`、`models/xiasha.mjs`、`models/nanchang.mjs` 和 `models/baoding.mjs`。新校区的建筑在 `models/jiangning.mjs`、`models/saihan.mjs`、`models/peach.mjs`、`models/yibin.mjs` 和 `models/laishan.mjs`，路牌、水岸等在 `models/streets.mjs`、`models/coast.mjs` 和 `models/waterside.mjs`，叠翠山网格在 `models/ridge.mjs`。两版游戏共用同一组数据。
+- `tools/rules.mjs` 会检查楼体中心和水域重叠、主路径穿过主体、各站碰撞、射击后悬浮物和移动。静态 GLB 适合查看模型。可交互的结构规则只在 HTML 游戏中运行。

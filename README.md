@@ -1,11 +1,13 @@
-# 奶娃飞行队 · 飞越六校
+# 奶娃飞行队 · 飞越八校
 
-[打开游戏厅](https://hhhbby.github.io/naiwa-campus/) · [六校实机对照](https://hhhbby.github.io/naiwa-campus/compare.html) · [建模依据和精度说明](campus-sources.md)
+[打开游戏厅](https://hhhbby.github.io/naiwa-campus/) · [八校实机对照](https://hhhbby.github.io/naiwa-campus/compare.html) · [建模依据和精度说明](campus-sources.md)
 
-电脑、手机浏览器均可游玩，手机推荐横屏。粒子写实版和地图版共用 89 个地标，另外两款早期游戏保留四校内容。
+电脑、手机浏览器均可游玩，手机推荐横屏。粒子写实版和地图版共用 156 个地标，另外两款早期游戏保留四校内容。
 
 | 校园 | 粒子写实版 | 地图版 | 实机对照 |
 | --- | --- | --- | --- |
+| 洛阳师范学院 · 伊滨校区 | [进入](https://hhhbby.github.io/naiwa-campus/play.html?school=LYNU) | [进入](https://hhhbby.github.io/naiwa-campus/map.html?school=LYNU) | [查看](https://hhhbby.github.io/naiwa-campus/compare.html?school=LYNU) |
+| 烟台大学 · 北校区 | [进入](https://hhhbby.github.io/naiwa-campus/play.html?school=YTU) | [进入](https://hhhbby.github.io/naiwa-campus/map.html?school=YTU) | [查看](https://hhhbby.github.io/naiwa-campus/compare.html?school=YTU) |
 | 河海大学 · 江宁校区 | [进入](https://hhhbby.github.io/naiwa-campus/play.html?school=HHU) | [进入](https://hhhbby.github.io/naiwa-campus/map.html?school=HHU) | [查看](https://hhhbby.github.io/naiwa-campus/compare.html?school=HHU) |
 | 内蒙古大学 · 北校区 | [进入](https://hhhbby.github.io/naiwa-campus/play.html?school=IMU) | [进入](https://hhhbby.github.io/naiwa-campus/map.html?school=IMU) | [查看](https://hhhbby.github.io/naiwa-campus/compare.html?school=IMU) |
 | 安徽工程大学 · 校本部 | [进入](https://hhhbby.github.io/naiwa-campus/play.html?school=AHPU) | [进入](https://hhhbby.github.io/naiwa-campus/map.html?school=AHPU) | [查看](https://hhhbby.github.io/naiwa-campus/compare.html?school=AHPU) |
