@@ -2,7 +2,7 @@
 
 [打开游戏厅](https://hhhbby.github.io/naiwa-campus/) · [八校实机对照](https://hhhbby.github.io/naiwa-campus/compare.html) · [建模依据和精度说明](campus-sources.md)
 
-电脑、手机浏览器均可游玩，手机推荐横屏。粒子写实版和地图版共用 156 个地标，另外两款早期游戏保留四校内容。
+电脑、手机浏览器均可游玩，手机推荐横屏。粒子写实版和地图版共用 159 个地标，另外两款早期游戏保留四校内容。
 
 | 校园 | 粒子写实版 | 地图版 | 实机对照 |
 | --- | --- | --- | --- |
@@ -15,14 +15,16 @@
 | 华东交通大学 · 双港北区 | [进入](https://hhhbby.github.io/naiwa-campus/play.html?school=ECJTU) | [进入](https://hhhbby.github.io/naiwa-campus/map.html?school=ECJTU) | [查看](https://hhhbby.github.io/naiwa-campus/compare.html?school=ECJTU) |
 | 河北农业大学 · 东校区 | [进入](https://hhhbby.github.io/naiwa-campus/play.html?school=HEBAU) | [进入](https://hhhbby.github.io/naiwa-campus/map.html?school=HEBAU) | [查看](https://hhhbby.github.io/naiwa-campus/compare.html?school=HEBAU) |
 
+安工程直达　[工程训练中心](https://hhhbby.github.io/naiwa-campus/play.html?school=AHPU&stop=9) · [第一食堂](https://hhhbby.github.io/naiwa-campus/play.html?school=AHPU&stop=17) · [田径场主席台](https://hhhbby.github.io/naiwa-campus/play.html?school=AHPU&stop=18) · [西区商铺](https://hhhbby.github.io/naiwa-campus/play.html?school=AHPU&stop=19)
+
 对照页每次只加载当前地点的两张实机截图，拖动分界线就能比较两个版本。点「从这里出发」进入所选地点。把当前对照页网址发给朋友，打开后也会定位到这里。
 
 - WASD 移动，Shift 加速，移动鼠标转向。按住 Alt 显示指针。
 - 左键开炮，按一次 G 开红眼，再按一次关闭。双击空格进入或退出飞行，空格上升，X 下降。
 - 1 脉冲炮、2 裂地炮、3 重力炮、4 散星炮。裂地炮单发范围约三层楼高，装填较慢。Q 或滚轮依次切换，换炮会收起光束。
 - Tab 传送，C 换校，H 查看快捷键，J 切换奶娃、灭霸、CS2 默认匪和月薪喵，B 选配乐，R 修复场景。
-- 地面可以破坏。连续命中能挖深弹坑，坑壁可以步行爬出，按 R 同时复原地面、楼体和植被。水面保留。
-- 打断最后一处承重连接后，墙和楼板会倾倒、撞地分裂。残块可以继续打碎，按 R 复原。为控制移动设备负荷，最多保留 264 块建筑残骸，超额优先清理远处的小块。
+- 地面可以破坏。开炮后准星下显示坑深。连续命中能挖深弹坑，坑壁可以步行爬出，按 R 同时复原地面、楼体和植被。水面保留。
+- 一侧墙柱大面积受损时，楼体会向缺口倾斜、分段断裂。校门、桥等构件在最后一处支撑断开时坠落。残块可以继续打碎，按 R 复原。为控制移动设备负荷，最多保留 264 块建筑残骸，超额优先清理远处的小块。
 - 手机用左侧摇杆、右侧滑动和屏幕按钮。点左上角的校名换学校，点小地图传送。点眼睛开关红眼，点炮型切换炮弹。
 
 灭霸、CS2 默认匪和月薪喵按玩家提供的参考图独立建模，图片没有显示的背部、下半身和动作是游戏化补全。CS2 默认匪的双枪是造型配件，射击沿用统一的肩炮玩法。切换内置角色不会清除已导入的本地 GLB。
