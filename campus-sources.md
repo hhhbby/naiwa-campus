@@ -138,3 +138,7 @@
 ### 内蒙古大学北校区
 
 西墙以学校的[快递服务采购结果](https://hqc.imu.edu.cn/info/1021/2761.htm)和[驿站相对超市的选址说明](https://nmgdxxyh.imu.edu.cn/info/1009/2195.htm)确定朝向与南北次序，参考[北校区便利店招租](https://www.ejy365.com/info/ejy348948)展示水果摊。[奥都资产经营公司公告](https://adzc.imu.edu.cn/info/1021/1233.htm)说明商城位于东门北侧、昭乌达路沿线，商场的餐饮还参考了[学生访谈](https://cn.colleges.chat/universities/nei-meng-gu-da-xue/)。本次补了沿街的三个楼体，长度、层高和墙面做了近似。6 个区域共 32 个可选店面、分区与窗口包含历史业态，楼层和店序按游戏视角安排。
+
+### 洛阳师范学院伊滨校区
+
+[学校路线说明](https://sites.lynu.edu.cn/yjs_xk/info/1004/1649.htm)、[餐厅地图](https://sites.lynu.edu.cn/ysfwzx/yczn.htm)、[物业服务中心快递指南](https://sites.lynu.edu.cn/zcjygs/info/1021/1373.htm)和[学校巡查记录](https://sites.lynu.edu.cn/zcjygs/info/1006/2576.htm)用于定位桃园、枣园商业区、餐厅及桃园餐厅西面的快递站。保留顺丰、申通在多乐多超市二楼和京东在农业银行二楼的关系。[迎新餐品](https://sites.lynu.edu.cn/zcjygs/info/1006/2776.htm)、[书院便利店](https://sites.lynu.edu.cn/zcjygs/info/1006/2426.htm)及[学生生活记录](https://cf-pages.colleges.chat/universities/luo-yang-shi-fan-xue-yuan/)用于选择业态。8 区 42 个首层可选店面、档口和服务分区。室内窗口外移，便利店和收发室的具体位置、各铺排列及尺寸为示意。
