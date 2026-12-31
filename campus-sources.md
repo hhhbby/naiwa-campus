@@ -27,6 +27,8 @@
 
 [2026 年招生章程](https://zs.zufe.edu.cn/info/1075/4746.htm)注明全日制本科新生在下沙校区就读，另见[计算机专业资料](https://info.zufe.edu.cn/info/1329/17106.htm)。以[学校信息公开网校园图](https://open.zufe.edu.cn/info/2005/1109.htm)对照路网、水体和教学楼编号。校门及广场参考[学校位置与入口照片](https://english.zufe.edu.cn/About_ZUFE1/Location.htm)和[风华校园雕塑资料](https://jsc.zufe.edu.cn/info/1003/1124.htm)。对照[南侧入口照片](https://english.zufe.edu.cn/images/xxfjt.jpg)修正校名石的缺角、金字、绿化岛及对景视线。按[下沙校区风貌](https://www.zufe.edu.cn/zufe2015/zcgk/xyfm1/xsxq.htm)和影像校对风华广场扇形水面、雕塑、图书馆幕墙与侧翼。
 
+下沙实验楼 E、F 的入口、玻璃转角和外墙字母也参考上述风貌照片。教学楼的数字、名称优先保留在靠路的侧面。铭牌的排版、尺寸按镜头可读性做了调整。
+
 ## 华东交通大学
 
 选南昌双港校本部的北区。[学院简介](https://xgxy.ecjtu.edu.cn/xygk/xyjj.htm)列有计算机科学与技术系，[校方迎新报道](https://www.ecjtu.edu.cn/info/1053/45182.htm)记录北区信工学院迎新点，[本科生转专业公示](https://xgxy.ecjtu.edu.cn/info/1013/93307.htm)也指向北区教 26 栋。以上资料用于确认主要教学区域，各年级具体课程或宿舍可能有差异。
@@ -66,6 +68,8 @@
 - 参照基建处的[分期建设资料](https://sites.lynu.edu.cn/xjb/info/1002/1138.htm)和[校园设计理念](https://sites.lynu.edu.cn/xjb/info/1003/1012.htm)判断图中哪些属于规划。东北、东南尚不能核实的建筑留空。旧图上的拟建医院未作为现状放入。
 - [校方课程图文第 10 页](https://sites.lynu.edu.cn/__local/1/03/20/6837036315FDBA78DC75BBF5DE5_4B0F69AB_5C6FC.pdf#page=10)和[门区正面照片](https://sites.lynu.edu.cn/flswzx/htgllink/htgl.htm)用于礼仪门两侧阙台、檐口、栅格和校名墙的比例。参考[校方风光](https://www.lynu.edu.cn/xxgk/xyfg.htm)、[基建处校园美景](https://sites.lynu.edu.cn/xjb/xymj.htm)和[校园全景](https://www.lynu.edu.cn/)复原图书馆朝广场和朝湖的两面、月明湖岛岸与亭子、宿舍园区、塔楼和连廊。
 - 以 17 级 Web Mercator 影像中像素 (27271419, 13331932) 为局部图框起点。当地每像素约 0.983 米。对齐校门、楼间空地和水岸，再按高一级影像校对运动场与附楼。
+
+月明湖和水岸的 6 条过水步道按已描绘的水面及岛岸相交区间分出 11 段桥面。数字是游戏中可通行路段数。石栏样式和礼仪门喷水池参考[校方图文](https://sites.lynu.edu.cn/ysfwzx/info/1013/1598.htm)，栏杆间距和桥拱高度用统一近似值。
 
 ## 烟台大学 · 北校区
 
