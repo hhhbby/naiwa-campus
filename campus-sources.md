@@ -134,3 +134,7 @@
 ### 河海大学江宁校区
 
 参照[学生处新生指南](https://xsc.hhu.edu.cn/2023/0903/c4711a264692/page.htm)、[校内服务点](https://cie.hhu.edu.cn/16187/listm.htm)、[信息中心移动宽带办理说明](https://hhic.hhu.edu.cn/2019/0824/c2922a194730/page.htm)以及[江宁校区食堂介绍](https://hqglc.hhu.edu.cn/2026/0429/c17372a325919/page.htm)，在将军山、叠翠山、牛首山、致高楼、八舍、十五舍和文体中心配置 7 个区域共 30 个门面、服务分区和餐饮窗口。快递公司在两个宿舍区的具体划分、店面宽度、楼内柜台移到外墙后的排布为游戏示意。
+
+### 内蒙古大学北校区
+
+西墙以学校的[快递服务采购结果](https://hqc.imu.edu.cn/info/1021/2761.htm)和[驿站相对超市的选址说明](https://nmgdxxyh.imu.edu.cn/info/1009/2195.htm)确定朝向与南北次序，参考[北校区便利店招租](https://www.ejy365.com/info/ejy348948)展示水果摊。[奥都资产经营公司公告](https://adzc.imu.edu.cn/info/1021/1233.htm)说明商城位于东门北侧、昭乌达路沿线，商场的餐饮还参考了[学生访谈](https://cn.colleges.chat/universities/nei-meng-gu-da-xue/)。本次补了沿街的三个楼体，长度、层高和墙面做了近似。6 个区域共 32 个可选店面、分区与窗口包含历史业态，楼层和店序按游戏视角安排。
