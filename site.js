@@ -40,3 +40,71 @@ if(navigator.share){
     catch(e){if(e.name!=='AbortError'){field.focus();field.select()}}
   });
 }
+
+// While the visitor chooses a campus, warm one version of the game. The
+// response carries a cache key that changes on each engine update.
+function warmGame(){
+  if(!/^https?:$/.test(location.protocol)||!matchMedia('(hover: hover) and (pointer: fine)').matches)return;
+  const link=document.createElement('link');
+  if(!link.relList.supports?.('prefetch'))return;
+  let pending,started=false,loading='',destination='',fallback;
+  const status=one('launch-status');
+  function cancel(){
+    clearTimeout(fallback);destination='';
+    if(status)status.hidden=true;
+  }
+  function finish(){
+    loading='';
+    const next=destination;
+    cancel();
+    if(next)location.assign(next);
+  }
+  function schedule(href,delay){
+    if(started)return;
+    clearTimeout(pending);
+    pending=setTimeout(async()=>{
+      const net=navigator.connection;
+      if(started||document.hidden||net?.saveData||/2g|3g/.test(net?.effectiveType))return;
+      started=true;
+      try{
+        const page=await fetch(href,{priority:'low'});
+        if(!page.ok||document.hidden)return;
+        const entry=(await page.text()).match(/src="(assets\/game\/(play|map)\.js\?v=[a-f0-9]{12})"/);
+        if(!entry||!href.startsWith(entry[2]+'.html')||document.hidden)return;
+        loading=entry[2];
+        link.onload=link.onerror=finish;
+        link.rel='prefetch';link.as='script';link.href=entry[1];document.head.append(link);
+      }catch{finish()}
+    },delay);
+  }
+  function interest(e){
+    const href=e.target.closest?.('a')?.getAttribute('href');
+    if(href&&/^(play|map)\.html(?:$|\?)/.test(href))schedule(href,200);
+  }
+  document.addEventListener('focusin',interest);
+  document.addEventListener('pointerover',interest);
+  document.addEventListener('pointerdown',()=>clearTimeout(pending));
+  // A navigation can abort a partial prefetch. Only for a matching, plain
+  // click, finish it once, showing feedback. A slow connection, new tab or
+  // unavailable prefetch always retains a direct path into the game.
+  document.addEventListener('click',e=>{
+    clearTimeout(pending);
+    const a=e.target.closest?.('a');
+    if(!a){if(e.target.closest?.('button'))cancel();return}
+    const again=a.href===destination;
+    cancel();
+    if(again||!status||!loading||e.defaultPrevented||e.button||e.ctrlKey||e.metaKey||e.altKey||e.shiftKey||
+       a.target||a.hasAttribute('download')||!a.getAttribute('href')?.startsWith(loading+'.html'))return;
+    e.preventDefault();
+    a.closest('dialog')?.close();
+    const school=a.closest('.school-card')?.querySelector('h3')?.textContent;
+    status.querySelector('span').textContent='正在进入'+(school||'游戏')+'…';
+    destination=a.href;status.hidden=false;
+    fallback=setTimeout(finish,3600);
+  });
+  status?.querySelector('button')?.addEventListener('click',cancel);
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')cancel()});
+  window.addEventListener('pagehide',()=>{clearTimeout(pending);loading='';cancel()});
+  window.addEventListener('load',()=>{if(!pending)schedule('play.html',800)},{once:true});
+}
+warmGame();

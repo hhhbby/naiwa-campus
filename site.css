@@ -196,3 +196,10 @@ dd{text-align:right;font-weight:650}
 }
 @media(max-width:350px){.shop-jump svg{display:none}}
 @media(prefers-reduced-motion:reduce){.school-card:hover{transform:none}}
+
+#launch-status{position:fixed;z-index:5;left:50%;bottom:24px;transform:translateX(-50%);display:flex;align-items:center;gap:12px;max-width:94vw;width:max-content;padding:9px 12px 9px 19px;color:white;background:#10363e;box-shadow:0 5px 22px #03292d36;border-radius:22px;font-size:15px}
+#launch-status:before{content:'';width:14px;height:14px;flex:none;border:3px solid #ffffff47;border-top-color:#ffde52;border-radius:50%;animation:launch-turn .7s linear infinite}
+#launch-status button{border-radius:13px;background:#ffffff1a;color:#ffdf69;padding:6px 13px;white-space:nowrap;font-weight:700}
+#launch-status button:hover{background:#ffffff2a}
+@keyframes launch-turn{to{transform:rotate(1turn)}}
+@media(prefers-reduced-motion:reduce){#launch-status:before{animation:none}}
