@@ -17,7 +17,11 @@
 
 安工程直达　[工程训练中心](https://hhhbby.github.io/naiwa-campus/play.html?school=AHPU&stop=9) · [第一食堂](https://hhhbby.github.io/naiwa-campus/play.html?school=AHPU&stop=17) · [田径场主席台](https://hhhbby.github.io/naiwa-campus/play.html?school=AHPU&stop=18) · [西区商铺](https://hhhbby.github.io/naiwa-campus/play.html?school=AHPU&stop=19)
 
-对照页每次只加载当前地点的两张实机截图，拖动分界线就能比较两个版本。点「从这里出发」进入所选地点。把当前对照页网址发给朋友，打开后也会定位到这里。
+对照页共 224 组实机图，每次只载入当前地点的两张，拖动分界线比较两个版本。地标与商铺有各自的地图和列表。在「逛商铺」中点店名可直接到门前。选择地图版会同步改变进入游戏的链接。把当前对照页的网址发给朋友，也会定位到这里。
+
+| [安工程 · 西区师生服务中心](https://hhhbby.github.io/naiwa-campus/compare.html?school=AHPU&market=1) | [华东交大 · 列车咖啡广场](https://hhhbby.github.io/naiwa-campus/compare.html?school=ECJTU&market=3) |
+| --- | --- |
+| [![安工程西区](assets/stops/AHPU-m01-film.jpg)](https://hhhbby.github.io/naiwa-campus/play.html?school=AHPU&market=1) | [![列车咖啡屋](assets/stops/ECJTU-11-film.jpg)](https://hhhbby.github.io/naiwa-campus/play.html?school=ECJTU&stop=11) |
 
 ## 操作
 
