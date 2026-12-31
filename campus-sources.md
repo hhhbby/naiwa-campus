@@ -122,3 +122,7 @@
 把西门对面桃李苑、学源街南侧成蹊苑的 62 个楼体加入同一张图。道路和建筑基底对照[安保部交通管控图](https://bw.zufe.edu.cn/info/1004/2155.htm)、[生活园区招租说明](https://www.chanjs.com/project/subject/subject_H%406b09aabb842.html)与航拍，园区分区参考[学生宿舍介绍](https://www.yunhanyuan.com/ask/8087.html)。文华餐厅和春晖餐厅在各自生活区的东北角，按[学校档口公告](https://open.zufe.edu.cn/info/1990/8555.htm)标注。升降平台、楼层、宿舍转角和店铺先后顺序有简化。
 
 图书馆下的浙财时光参考[学校招生介绍](https://www.sohu.com/a/905596872_121117449)与[无眠书店介绍](https://cn-faxie.org.cn/detail.html?contentId=421&id=33)。学友超市等取自交通图标注。行政楼咖啡店参考[询价公告](https://open.zufe.edu.cn/info/1990/8594.htm)，只确认了在楼内。书店分区、楼内咖啡及部分食堂窗口移至外立面供玩家观看，品牌用普通文字表示。
+
+### 华东交通大学
+
+北区商业街与北区食堂分开建模。业态参考[华交经营性资产公告](https://kjy.ecjtu.edu.cn/info/1078/1116.htm)和[新生生活指南](https://www.sohu.com/a/336317262_716396)，红旗超市、全家、快递点等保留资料当年的名称，学生之家内街和楼上业态沿街展示。列车文化区参考[校方广场活动报道](https://xw.ecjtu.edu.cn/info/1045/68726.htm)、[列车咖啡屋介绍](https://www.gafei.com/kafeibiji-100034)及[功能区资料](https://www.makecoffee.cn/info-%E5%88%97%E8%BD%A6)，将列车与半露天站台组合，在客车上区分咖啡、校园文创和活动空间。列车的长度、配色、窗数和标牌是比例近似。
